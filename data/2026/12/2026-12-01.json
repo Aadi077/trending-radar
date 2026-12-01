@@ -1,0 +1,416 @@
+{
+  "date": "2026-12-01",
+  "window_start": "2026-11-24",
+  "categories": {
+    "All languages": [
+      {
+        "name": "trustno1-coder/VIctory-NVIDIA",
+        "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+        "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+        "language": "Rust",
+        "stars": 11016,
+        "created_at": "2026-11-25T23:35:29Z"
+      },
+      {
+        "name": "alesha-pro/llm.asm",
+        "url": "https://github.com/alesha-pro/llm.asm",
+        "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+        "language": "Assembly",
+        "stars": 4279,
+        "created_at": "2026-11-25T07:28:51Z"
+      },
+      {
+        "name": "Reukix/Reloc",
+        "url": "https://github.com/Reukix/Reloc",
+        "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+        "language": "Swift",
+        "stars": 4231,
+        "created_at": "2026-11-25T17:29:48Z"
+      },
+      {
+        "name": "nexu-io/opengame",
+        "url": "https://github.com/nexu-io/opengame",
+        "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+        "language": "TypeScript",
+        "stars": 4210,
+        "created_at": "2026-11-25T10:35:45Z"
+      },
+      {
+        "name": "fxceless/victory-fork",
+        "url": "https://github.com/fxceless/victory-fork",
+        "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+        "language": "Rust",
+        "stars": 3392,
+        "created_at": "2026-11-24T18:02:37Z"
+      },
+      {
+        "name": "gary23w/f-ck_data_brokers",
+        "url": "https://github.com/gary23w/f-ck_data_brokers",
+        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+        "language": "Python",
+        "stars": 3364,
+        "created_at": "2026-11-26T17:53:07Z"
+      },
+      {
+        "name": "Leaf82770/windows-mica-backdrop-customizer",
+        "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+        "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+        "language": "C#",
+        "stars": 2157,
+        "created_at": "2026-11-27T15:24:42Z"
+      },
+      {
+        "name": "quartzdev666/windows-pdf-editor",
+        "url": "https://github.com/quartzdev666/windows-pdf-editor",
+        "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+        "language": "Python",
+        "stars": 2137,
+        "created_at": "2026-11-27T15:09:07Z"
+      },
+      {
+        "name": "QuixiAI/nvdriver",
+        "url": "https://github.com/QuixiAI/nvdriver",
+        "description": "",
+        "language": "Rust",
+        "stars": 2081,
+        "created_at": "2026-11-27T20:42:34Z"
+      },
+      {
+        "name": "hollow-445/windows-keyboard-manager",
+        "url": "https://github.com/hollow-445/windows-keyboard-manager",
+        "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
+        "language": "Haskell",
+        "stars": 2058,
+        "created_at": "2026-11-27T15:16:16Z"
+      }
+    ],
+    "Python": [
+      {
+        "name": "gary23w/f-ck_data_brokers",
+        "url": "https://github.com/gary23w/f-ck_data_brokers",
+        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+        "language": "Python",
+        "stars": 3364,
+        "created_at": "2026-11-26T17:53:07Z"
+      },
+      {
+        "name": "quartzdev666/windows-pdf-editor",
+        "url": "https://github.com/quartzdev666/windows-pdf-editor",
+        "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+        "language": "Python",
+        "stars": 2137,
+        "created_at": "2026-11-27T15:09:07Z"
+      },
+      {
+        "name": "Nest5599/windows-pdf-editor",
+        "url": "https://github.com/Nest5599/windows-pdf-editor",
+        "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, and rearrange PDF pages with an intuitive GUI.",
+        "language": "Python",
+        "stars": 892,
+        "created_at": "2026-11-29T09:07:47Z"
+      },
+      {
+        "name": "Glyph209/multiworld-game-randomizer-windows",
+        "url": "https://github.com/Glyph209/multiworld-game-randomizer-windows",
+        "description": "Free open-source multiworld game randomizer for Windows with multiplayer item sharing and cross-game adventures.",
+        "language": "Python",
+        "stars": 879,
+        "created_at": "2026-11-29T10:36:46Z"
+      },
+      {
+        "name": "Lab27682/rimworld-mod-manager-windows",
+        "url": "https://github.com/Lab27682/rimworld-mod-manager-windows",
+        "description": "Free open-source RimWorld mod manager for Windows with automatic mod sorting, load order management, and mod organization.",
+        "language": "Python",
+        "stars": 871,
+        "created_at": "2026-11-29T11:27:01Z"
+      },
+      {
+        "name": "stellarr-studio/kelvaroq",
+        "url": "https://github.com/stellarr-studio/kelvaroq",
+        "description": "Experimental Xbox Series compatibility runtime for Windows x64, built in Rust.",
+        "language": "Python",
+        "stars": 695,
+        "created_at": "2026-11-24T22:58:04Z"
+      },
+      {
+        "name": "stonemillkeystone33/nsp-box-emulator-x64",
+        "url": "https://github.com/stonemillkeystone33/nsp-box-emulator-x64",
+        "description": "NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator",
+        "language": "Python",
+        "stars": 686,
+        "created_at": "2026-11-30T20:31:14Z"
+      },
+      {
+        "name": "oatraven/pro-tools-audio-x64",
+        "url": "https://github.com/oatraven/pro-tools-audio-x64",
+        "description": "Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools",
+        "language": "Python",
+        "stars": 675,
+        "created_at": "2026-11-30T07:12:27Z"
+      },
+      {
+        "name": "eelbaz/Recursive-Self-Improving-Loopers",
+        "url": "https://github.com/eelbaz/Recursive-Self-Improving-Loopers",
+        "description": "Recursive Self Improving Loopers: Autonomous Multi-Generation Recursive Self-Improvement (SelfWrite) & Banach Fixed-Point Alignment for Looped MoE Transformers",
+        "language": "Python",
+        "stars": 630,
+        "created_at": "2026-11-25T20:14:03Z"
+      },
+      {
+        "name": "chunkbuffer/gemma-3-local-ai-win64",
+        "url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
+        "description": "Gemma 3, Gemma 3 Download Free Windows x64, Gemma 3 Pro Portable Setup Studio Edition, Gemma 3 Local AI",
+        "language": "Python",
+        "stars": 619,
+        "created_at": "2026-11-30T02:41:13Z"
+      }
+    ],
+    "TypeScript": [
+      {
+        "name": "nexu-io/opengame",
+        "url": "https://github.com/nexu-io/opengame",
+        "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+        "language": "TypeScript",
+        "stars": 4210,
+        "created_at": "2026-11-25T10:35:45Z"
+      },
+      {
+        "name": "linjiejim/ohmwork",
+        "url": "https://github.com/linjiejim/ohmwork",
+        "description": "\u4ea4\u4e92\u5f0f\u7535\u5b50\u7535\u8def\u5b66\u5802\uff1a\u7528\u53ef\u4ee5\u52a8\u624b\u62e8\u5f04\u7684\u4eff\u771f\u5b66\u7535\u8def",
+        "language": "TypeScript",
+        "stars": 1085,
+        "created_at": "2026-11-24T05:08:10Z"
+      },
+      {
+        "name": "umbra527/windows-multi-store-game-launcher",
+        "url": "https://github.com/umbra527/windows-multi-store-game-launcher",
+        "description": "Free open-source Windows game launcher for Epic Games, GOG and Amazon Games libraries in one desktop app.",
+        "language": "TypeScript",
+        "stars": 912,
+        "created_at": "2026-11-29T11:51:24Z"
+      },
+      {
+        "name": "loop474/league-of-legends-client-toolkit",
+        "url": "https://github.com/loop474/league-of-legends-client-toolkit",
+        "description": "Free open-source League of Legends client manager, LCU API toolkit, automation and desktop utilities for Windows.",
+        "language": "TypeScript",
+        "stars": 910,
+        "created_at": "2026-11-29T12:05:18Z"
+      },
+      {
+        "name": "willow58-lab/path-of-exile-price-checker",
+        "url": "https://github.com/willow58-lab/path-of-exile-price-checker",
+        "description": "Free open-source Path of Exile trade tool for instant item price checking, market values and in-game overlays on Windows.",
+        "language": "TypeScript",
+        "stars": 897,
+        "created_at": "2026-11-29T10:31:12Z"
+      },
+      {
+        "name": "grid576/windows-game-mod-manager",
+        "url": "https://github.com/grid576/windows-game-mod-manager",
+        "description": "Free open-source Windows game mod manager for installing, organizing, sorting, and managing game mods and load orders.",
+        "language": "TypeScript",
+        "stars": 893,
+        "created_at": "2026-11-29T10:19:07Z"
+      },
+      {
+        "name": "elkar5334/thunderstore-mod-manager",
+        "url": "https://github.com/elkar5334/thunderstore-mod-manager",
+        "description": "Free Windows game mod manager for Thunderstore mods, mod profiles, one-click installs, updates, and game customization.",
+        "language": "TypeScript",
+        "stars": 890,
+        "created_at": "2026-11-29T10:15:23Z"
+      },
+      {
+        "name": "zero3664/steam-library-manager",
+        "url": "https://github.com/zero3664/steam-library-manager",
+        "description": "Free Windows Steam ROM Manager for bulk importing emulator games, organizing non-Steam shortcuts and managing game artwork.",
+        "language": "TypeScript",
+        "stars": 874,
+        "created_at": "2026-11-29T11:01:34Z"
+      },
+      {
+        "name": "teakcode240/discord-client-mod-windows",
+        "url": "https://github.com/teakcode240/discord-client-mod-windows",
+        "description": "Free open-source Discord client mod for Windows with 300+ plugins, themes and desktop customization",
+        "language": "TypeScript",
+        "stars": 820,
+        "created_at": "2026-11-29T12:13:53Z"
+      },
+      {
+        "name": "Wangdev0/ebti",
+        "url": "https://github.com/Wangdev0/ebti",
+        "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+        "language": "TypeScript",
+        "stars": 813,
+        "created_at": "2026-11-30T16:12:36Z"
+      }
+    ],
+    "Rust": [
+      {
+        "name": "trustno1-coder/VIctory-NVIDIA",
+        "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+        "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+        "language": "Rust",
+        "stars": 11016,
+        "created_at": "2026-11-25T23:35:29Z"
+      },
+      {
+        "name": "fxceless/victory-fork",
+        "url": "https://github.com/fxceless/victory-fork",
+        "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+        "language": "Rust",
+        "stars": 3392,
+        "created_at": "2026-11-24T18:02:37Z"
+      },
+      {
+        "name": "QuixiAI/nvdriver",
+        "url": "https://github.com/QuixiAI/nvdriver",
+        "description": "",
+        "language": "Rust",
+        "stars": 2081,
+        "created_at": "2026-11-27T20:42:34Z"
+      },
+      {
+        "name": "ZigZagBoi1/ScarlettPort",
+        "url": "https://github.com/ZigZagBoi1/ScarlettPort",
+        "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
+        "language": "Rust",
+        "stars": 1927,
+        "created_at": "2026-11-24T09:36:26Z"
+      },
+      {
+        "name": "readmet3xt-lab/foxhound",
+        "url": "https://github.com/readmet3xt-lab/foxhound",
+        "description": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.",
+        "language": "Rust",
+        "stars": 1895,
+        "created_at": "2026-11-26T21:26:45Z"
+      },
+      {
+        "name": "sol1560/Captae",
+        "url": "https://github.com/sol1560/Captae",
+        "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+        "language": "Rust",
+        "stars": 1564,
+        "created_at": "2026-11-26T17:28:47Z"
+      },
+      {
+        "name": "beautifulrem/tdl-next",
+        "url": "https://github.com/beautifulrem/tdl-next",
+        "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+        "language": "Rust",
+        "stars": 1288,
+        "created_at": "2026-11-26T17:00:03Z"
+      },
+      {
+        "name": "DoubleGhosty/cool_fox",
+        "url": "https://github.com/DoubleGhosty/cool_fox",
+        "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
+        "language": "Rust",
+        "stars": 1229,
+        "created_at": "2026-11-26T08:48:31Z"
+      },
+      {
+        "name": "ghost075364/luau-windows-runtime",
+        "url": "https://github.com/ghost075364/luau-windows-runtime",
+        "description": "Free standalone Luau runtime for Windows with async APIs, scripting tools, filesystem and networking support.",
+        "language": "Rust",
+        "stars": 919,
+        "created_at": "2026-11-29T11:49:38Z"
+      },
+      {
+        "name": "rust504/pc-game-save-backup-manager",
+        "url": "https://github.com/rust504/pc-game-save-backup-manager",
+        "description": "Free Windows game save backup and restore tool for Steam, Epic, GOG, PC games, and Steam Deck.",
+        "language": "Rust",
+        "stars": 887,
+        "created_at": "2026-11-29T11:04:18Z"
+      }
+    ],
+    "Go": [
+      {
+        "name": "Nwflower/Reims-Go",
+        "url": "https://github.com/Nwflower/Reims-Go",
+        "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
+        "language": "Go",
+        "stars": 1128,
+        "created_at": "2026-11-28T10:38:22Z"
+      },
+      {
+        "name": "fzakaria/tabc",
+        "url": "https://github.com/fzakaria/tabc",
+        "description": "An OCI runtime that runs each container in a browser tab.",
+        "language": "Go",
+        "stars": 364,
+        "created_at": "2026-11-25T23:02:26Z"
+      },
+      {
+        "name": "fzakaria/tabernetes",
+        "url": "https://github.com/fzakaria/tabernetes",
+        "description": "A Kubernetes cluster whose nodes are browser tabs",
+        "language": "Go",
+        "stars": 314,
+        "created_at": "2026-11-27T00:55:00Z"
+      },
+      {
+        "name": "CodeGeek04/agent-desktop-fleet",
+        "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+        "description": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
+        "language": "Go",
+        "stars": 232,
+        "created_at": "2026-11-27T12:19:13Z"
+      },
+      {
+        "name": "byJoey/dun",
+        "url": "https://github.com/byJoey/dun",
+        "description": "\u4e00\u6761\u547d\u4ee4\u88c5\u597d Reality \u5077\u81ea\u5df1\u3001AnyTLS\u3001CF WS\u3001Hysteria2\uff1asing-box \u9a71\u52a8\uff0c\u81ea\u5e26\u8ba2\u9605\u3001\u5206\u6d41\u3001\u9632 DNS \u6cc4\u9732\u548c\u968f\u673a\u4f2a\u88c5\u7ad9",
+        "language": "Go",
+        "stars": 182,
+        "created_at": "2026-11-25T17:15:17Z"
+      },
+      {
+        "name": "madrays/trackferry",
+        "url": "https://github.com/madrays/trackferry",
+        "description": "\u5c0f\u7231\u70b9\u6b4c\uff0c\u98de\u725b\u66f2\u5e93\u4f18\u5148",
+        "language": "Go",
+        "stars": 158,
+        "created_at": "2026-11-24T03:09:47Z"
+      },
+      {
+        "name": "Athar-HQ/Athar",
+        "url": "https://github.com/Athar-HQ/Athar",
+        "description": "",
+        "language": "Go",
+        "stars": 115,
+        "created_at": "2026-11-24T21:13:43Z"
+      },
+      {
+        "name": "skylink9119/DaeStudio",
+        "url": "https://github.com/skylink9119/DaeStudio",
+        "description": "DaeStudio: dae eBPF \u7ba1\u7406\u9762\u677f\uff0c\u652f\u6301 iStoreOS\u3001OpenWrt \u548c Linux\u3002",
+        "language": "Go",
+        "stars": 106,
+        "created_at": "2026-11-25T10:38:29Z"
+      },
+      {
+        "name": "dwisiswant0/git-coworktree",
+        "url": "https://github.com/dwisiswant0/git-coworktree",
+        "description": "git worktree, but copy-on-write on APFS, btrfs and XFS.",
+        "language": "Go",
+        "stars": 102,
+        "created_at": "2026-11-27T16:04:47Z"
+      },
+      {
+        "name": "haydardsx/iquji-community-ops",
+        "url": "https://github.com/haydardsx/iquji-community-ops",
+        "description": "iQuji Ops \u2014 source-available desktop deployment and server monitoring for Docker Swarm and Jenkins.",
+        "language": "Go",
+        "stars": 97,
+        "created_at": "2026-11-26T10:12:39Z"
+      }
+    ]
+  }
+}
