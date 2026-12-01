@@ -2,24 +2,24 @@
 
 A weekday archive of the fastest-rising **new** GitHub repositories (created in the last 7 days, ranked by stars), collected automatically by GitHub Actions.
 
-**Last updated:** 2026-11-27 · **Days archived:** 59
+**Last updated:** 2026-12-01 · **Days archived:** 60
 
 ## Today's top new repos
 
 | # | Repo | ⭐ | Description |
 |---|---|---|---|
-| 1 | [Marvisak/VIctory](https://github.com/Marvisak/VIctory) | 13,784 | An attempt at running GTA VI on PC |
-| 2 | [xcl-dev/xcl](https://github.com/xcl-dev/xcl) | 8,726 | Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the c... |
-| 3 | [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) | 6,686 | Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updat... |
-| 4 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 4,446 | Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions wi... |
-| 5 | [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) | 4,359 | XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux) |
-| 6 | [fxceless/victory-fork](https://github.com/fxceless/victory-fork) | 3,358 | Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC.... |
-| 7 | [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | 2,867 | VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with ... |
-| 8 | [ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy) | 2,646 | A continuation of Leonida, the Xbox > PC port interface for GTA VI |
-| 9 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | 2,193 | The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+... |
-| 10 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 2,153 | Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer w... |
+| 1 | [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | 11,016 | VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with ... |
+| 2 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 4,279 | Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer w... |
+| 3 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | 4,231 | iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) |
+| 4 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | 4,210 | The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (... |
+| 5 | [fxceless/victory-fork](https://github.com/fxceless/victory-fork) | 3,392 | Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC.... |
+| 6 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 3,364 | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion request... |
+| 7 | [Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) | 2,157 | Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 app... |
+| 8 | [quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) | 2,137 | Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages... |
+| 9 | [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver) | 2,081 |  |
+| 10 | [hollow-445/windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) | 2,058 | Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, ... |
 
-More languages: [`data/2026/11/2026-11-27.md`](data/2026/11/2026-11-27.md)
+More languages: [`data/2026/12/2026-12-01.md`](data/2026/12/2026-12-01.md)
 
 ## How it works
 
