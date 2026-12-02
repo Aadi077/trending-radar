@@ -1,0 +1,416 @@
+{
+  "date": "2026-12-02",
+  "window_start": "2026-11-25",
+  "categories": {
+    "All languages": [
+      {
+        "name": "QuixiAI/nvdriver",
+        "url": "https://github.com/QuixiAI/nvdriver",
+        "description": "",
+        "language": "Rust",
+        "stars": 4922,
+        "created_at": "2026-11-27T20:42:34Z"
+      },
+      {
+        "name": "nexu-io/opengame",
+        "url": "https://github.com/nexu-io/opengame",
+        "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+        "language": "TypeScript",
+        "stars": 4786,
+        "created_at": "2026-11-25T10:35:45Z"
+      },
+      {
+        "name": "alesha-pro/llm.asm",
+        "url": "https://github.com/alesha-pro/llm.asm",
+        "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+        "language": "Assembly",
+        "stars": 4703,
+        "created_at": "2026-11-25T07:28:51Z"
+      },
+      {
+        "name": "Reukix/Reloc",
+        "url": "https://github.com/Reukix/Reloc",
+        "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+        "language": "Swift",
+        "stars": 4588,
+        "created_at": "2026-11-25T17:29:48Z"
+      },
+      {
+        "name": "gary23w/f-ck_data_brokers",
+        "url": "https://github.com/gary23w/f-ck_data_brokers",
+        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+        "language": "Python",
+        "stars": 3885,
+        "created_at": "2026-11-26T17:53:07Z"
+      },
+      {
+        "name": "readmet3xt-lab/foxhound",
+        "url": "https://github.com/readmet3xt-lab/foxhound",
+        "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
+        "language": "Rust",
+        "stars": 3064,
+        "created_at": "2026-11-26T21:26:45Z"
+      },
+      {
+        "name": "baidu/Unlimited-SVG",
+        "url": "https://github.com/baidu/Unlimited-SVG",
+        "description": "Unlimited SVG Works: Trace On \u2014 Projection of Visual Worlds into SVG-Anything",
+        "language": "Python",
+        "stars": 1785,
+        "created_at": "2026-11-25T03:33:15Z"
+      },
+      {
+        "name": "sol1560/Captae",
+        "url": "https://github.com/sol1560/Captae",
+        "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+        "language": "Rust",
+        "stars": 1738,
+        "created_at": "2026-11-26T17:28:47Z"
+      },
+      {
+        "name": "Nwflower/Reims-Go",
+        "url": "https://github.com/Nwflower/Reims-Go",
+        "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
+        "language": "Go",
+        "stars": 1675,
+        "created_at": "2026-11-28T10:38:22Z"
+      },
+      {
+        "name": "beautifulrem/tdl-next",
+        "url": "https://github.com/beautifulrem/tdl-next",
+        "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+        "language": "Rust",
+        "stars": 1652,
+        "created_at": "2026-11-26T17:00:03Z"
+      }
+    ],
+    "Python": [
+      {
+        "name": "gary23w/f-ck_data_brokers",
+        "url": "https://github.com/gary23w/f-ck_data_brokers",
+        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+        "language": "Python",
+        "stars": 3885,
+        "created_at": "2026-11-26T17:53:07Z"
+      },
+      {
+        "name": "baidu/Unlimited-SVG",
+        "url": "https://github.com/baidu/Unlimited-SVG",
+        "description": "Unlimited SVG Works: Trace On \u2014 Projection of Visual Worlds into SVG-Anything",
+        "language": "Python",
+        "stars": 1785,
+        "created_at": "2026-11-25T03:33:15Z"
+      },
+      {
+        "name": "wespreadjam/openaeo",
+        "url": "https://github.com/wespreadjam/openaeo",
+        "description": "",
+        "language": "Python",
+        "stars": 724,
+        "created_at": "2026-11-29T19:24:32Z"
+      },
+      {
+        "name": "Dgkncn/g1-acq-plus",
+        "url": "https://github.com/Dgkncn/g1-acq-plus",
+        "description": "\ud83d\udea8\u3010\u4eca\u65e5\u66f4\u65b0\uff1a\u76ee\u524d\u8c8c\u4f3c\u53ea\u6709\u571f\u533a Ultra 5x \u8fd8\u53ef\u4ee5\u5f00\uff0c20x \u7b49\u53e3\u5b50\u90fd\u5df2\u7ecf\u5c01\u5835\uff0c\u8fd8\u5728\u53d1\u6398\u4e2d\uff0c\u7b49\u5f85\u65b0\u7684\u65b9\u6848\u51fa\u6765\u3011Google One \u9690\u85cf\u4f18\u60e0\u6a21\u5757 \u2014 @zixunclub",
+        "language": "Python",
+        "stars": 665,
+        "created_at": "2026-11-25T02:23:26Z"
+      },
+      {
+        "name": "stonemillkeystone33/nsp-box-emulator-x64",
+        "url": "https://github.com/stonemillkeystone33/nsp-box-emulator-x64",
+        "description": "NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator",
+        "language": "Python",
+        "stars": 660,
+        "created_at": "2026-11-30T20:31:14Z"
+      },
+      {
+        "name": "oatraven/pro-tools-audio-x64",
+        "url": "https://github.com/oatraven/pro-tools-audio-x64",
+        "description": "Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools",
+        "language": "Python",
+        "stars": 653,
+        "created_at": "2026-11-30T07:12:27Z"
+      },
+      {
+        "name": "eelbaz/Recursive-Self-Improving-Loopers",
+        "url": "https://github.com/eelbaz/Recursive-Self-Improving-Loopers",
+        "description": "Recursive Self Improving Loopers: Autonomous Multi-Generation Recursive Self-Improvement (SelfWrite) & Banach Fixed-Point Alignment for Looped MoE Transformers",
+        "language": "Python",
+        "stars": 642,
+        "created_at": "2026-11-25T20:14:03Z"
+      },
+      {
+        "name": "Robbyant/lingbot-map-v2",
+        "url": "https://github.com/Robbyant/lingbot-map-v2",
+        "description": "LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction",
+        "language": "Python",
+        "stars": 630,
+        "created_at": "2026-11-26T10:17:03Z"
+      },
+      {
+        "name": "Root0ne/gguf-radar",
+        "url": "https://github.com/Root0ne/gguf-radar",
+        "description": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+        "language": "Python",
+        "stars": 607,
+        "created_at": "2026-11-27T16:43:35Z"
+      },
+      {
+        "name": "tantivyassembly/american-truck-simulator-companion-x64",
+        "url": "https://github.com/tantivyassembly/american-truck-simulator-companion-x64",
+        "description": "American Truck Simulator Companion, American Truck Simulator Companion Windows, American Truck Simulator Companion, American Truck Simulator",
+        "language": "Python",
+        "stars": 568,
+        "created_at": "2026-11-30T07:06:23Z"
+      }
+    ],
+    "TypeScript": [
+      {
+        "name": "nexu-io/opengame",
+        "url": "https://github.com/nexu-io/opengame",
+        "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+        "language": "TypeScript",
+        "stars": 4786,
+        "created_at": "2026-11-25T10:35:45Z"
+      },
+      {
+        "name": "Wangdev0/ebti",
+        "url": "https://github.com/Wangdev0/ebti",
+        "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+        "language": "TypeScript",
+        "stars": 1160,
+        "created_at": "2026-11-30T16:12:36Z"
+      },
+      {
+        "name": "antfu/img-auto-parallax",
+        "url": "https://github.com/antfu/img-auto-parallax",
+        "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+        "language": "TypeScript",
+        "stars": 695,
+        "created_at": "2026-11-30T07:59:14Z"
+      },
+      {
+        "name": "sherwinvishesh/clara",
+        "url": "https://github.com/sherwinvishesh/clara",
+        "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+        "language": "TypeScript",
+        "stars": 674,
+        "created_at": "2026-11-26T23:46:06Z"
+      },
+      {
+        "name": "egretprairie62787/solana-bot-cli",
+        "url": "https://github.com/egretprairie62787/solana-bot-cli",
+        "description": "Solana Bot Cli, Solana Bot Cli Windows, Solana Bot Cli, Solana",
+        "language": "TypeScript",
+        "stars": 583,
+        "created_at": "2026-11-30T04:27:26Z"
+      },
+      {
+        "name": "douglas3554/uniswap-v4-mev-bot",
+        "url": "https://github.com/douglas3554/uniswap-v4-mev-bot",
+        "description": "Uniswap V4 Mev Bot, Uniswap V4 Mev Bot Windows, Uniswap V4 Mev Bot, Uniswap V4 MEV Bot",
+        "language": "TypeScript",
+        "stars": 566,
+        "created_at": "2026-11-30T04:20:36Z"
+      },
+      {
+        "name": "firecrawl/yoji",
+        "url": "https://github.com/firecrawl/yoji",
+        "description": "yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.",
+        "language": "TypeScript",
+        "stars": 480,
+        "created_at": "2026-11-27T22:17:06Z"
+      },
+      {
+        "name": "Mata60/jupiter-trading-bot",
+        "url": "https://github.com/Mata60/jupiter-trading-bot",
+        "description": "Jupiter Trading Bot, Jupiter Trading Bot Windows, Jupiter Trading Bot, Jupiter",
+        "language": "TypeScript",
+        "stars": 456,
+        "created_at": "2026-11-30T04:19:01Z"
+      },
+      {
+        "name": "tshadofr/Leila",
+        "url": "https://github.com/tshadofr/Leila",
+        "description": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher.",
+        "language": "TypeScript",
+        "stars": 436,
+        "created_at": "2026-11-28T18:09:03Z"
+      },
+      {
+        "name": "sienna247/binance-trading-bot-sniper",
+        "url": "https://github.com/sienna247/binance-trading-bot-sniper",
+        "description": "Binance Trading Bot Sniper, Binance Trading Bot Sniper Windows, Binance Trading Bot Sniper, Binance Trading Bot",
+        "language": "TypeScript",
+        "stars": 371,
+        "created_at": "2026-11-30T04:24:33Z"
+      }
+    ],
+    "Rust": [
+      {
+        "name": "QuixiAI/nvdriver",
+        "url": "https://github.com/QuixiAI/nvdriver",
+        "description": "",
+        "language": "Rust",
+        "stars": 4922,
+        "created_at": "2026-11-27T20:42:34Z"
+      },
+      {
+        "name": "readmet3xt-lab/foxhound",
+        "url": "https://github.com/readmet3xt-lab/foxhound",
+        "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
+        "language": "Rust",
+        "stars": 3064,
+        "created_at": "2026-11-26T21:26:45Z"
+      },
+      {
+        "name": "sol1560/Captae",
+        "url": "https://github.com/sol1560/Captae",
+        "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+        "language": "Rust",
+        "stars": 1738,
+        "created_at": "2026-11-26T17:28:47Z"
+      },
+      {
+        "name": "beautifulrem/tdl-next",
+        "url": "https://github.com/beautifulrem/tdl-next",
+        "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+        "language": "Rust",
+        "stars": 1652,
+        "created_at": "2026-11-26T17:00:03Z"
+      },
+      {
+        "name": "DoubleGhosty/cool_fox",
+        "url": "https://github.com/DoubleGhosty/cool_fox",
+        "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
+        "language": "Rust",
+        "stars": 1253,
+        "created_at": "2026-11-26T08:48:31Z"
+      },
+      {
+        "name": "lobomfz/VIctory-xmem",
+        "url": "https://github.com/lobomfz/VIctory-xmem",
+        "description": "",
+        "language": "Rust",
+        "stars": 1250,
+        "created_at": "2026-11-28T02:16:43Z"
+      },
+      {
+        "name": "eikkapine/jaxe",
+        "url": "https://github.com/eikkapine/jaxe",
+        "description": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
+        "language": "Rust",
+        "stars": 931,
+        "created_at": "2026-11-27T13:53:26Z"
+      },
+      {
+        "name": "dazacode/vilauncher",
+        "url": "https://github.com/dazacode/vilauncher",
+        "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
+        "language": "Rust",
+        "stars": 922,
+        "created_at": "2026-11-27T01:11:31Z"
+      },
+      {
+        "name": "DimitriFourny/fast-decomp",
+        "url": "https://github.com/DimitriFourny/fast-decomp",
+        "description": "Ultrafast x86-64 decompiler",
+        "language": "Rust",
+        "stars": 540,
+        "created_at": "2026-11-26T08:03:46Z"
+      },
+      {
+        "name": "rokartur/vsrustium",
+        "url": "https://github.com/rokartur/vsrustium",
+        "description": "VS Code, rebuilt in Rust.",
+        "language": "Rust",
+        "stars": 535,
+        "created_at": "2026-11-25T10:08:13Z"
+      }
+    ],
+    "Go": [
+      {
+        "name": "Nwflower/Reims-Go",
+        "url": "https://github.com/Nwflower/Reims-Go",
+        "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
+        "language": "Go",
+        "stars": 1675,
+        "created_at": "2026-11-28T10:38:22Z"
+      },
+      {
+        "name": "fzakaria/tabc",
+        "url": "https://github.com/fzakaria/tabc",
+        "description": "An OCI runtime that runs each container in a browser tab.",
+        "language": "Go",
+        "stars": 379,
+        "created_at": "2026-11-25T23:02:26Z"
+      },
+      {
+        "name": "fzakaria/tabernetes",
+        "url": "https://github.com/fzakaria/tabernetes",
+        "description": "A Kubernetes cluster whose nodes are browser tabs",
+        "language": "Go",
+        "stars": 342,
+        "created_at": "2026-11-27T00:55:00Z"
+      },
+      {
+        "name": "CodeGeek04/agent-desktop-fleet",
+        "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+        "description": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
+        "language": "Go",
+        "stars": 251,
+        "created_at": "2026-11-27T12:19:13Z"
+      },
+      {
+        "name": "byJoey/dun",
+        "url": "https://github.com/byJoey/dun",
+        "description": "\u4e00\u6761\u547d\u4ee4\u88c5\u597d Reality \u5077\u81ea\u5df1\u3001AnyTLS\u3001CF WS\u3001Hysteria2\uff1asing-box \u9a71\u52a8\uff0c\u81ea\u5e26\u8ba2\u9605\u3001\u5206\u6d41\u3001\u9632 DNS \u6cc4\u9732\u548c\u968f\u673a\u4f2a\u88c5\u7ad9",
+        "language": "Go",
+        "stars": 196,
+        "created_at": "2026-11-25T17:15:17Z"
+      },
+      {
+        "name": "Futureppo/fuck_baidunetdisk",
+        "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+        "description": "\u53bb\u4f60\u5988\u7684\u9650\u901f\uff0c\u767e\u5ea6\u7f51\u76d8\u4e0d\u9650\u901f\u4e0b\u8f7d\uff01",
+        "language": "Go",
+        "stars": 184,
+        "created_at": "2026-11-30T11:52:19Z"
+      },
+      {
+        "name": "rohamrajabzadeh/raspberry-vpn",
+        "url": "https://github.com/rohamrajabzadeh/raspberry-vpn",
+        "description": "Turn a Raspberry Pi into a WiFi access point that sends everything through a VPN. Web panel, kill switch, Double VPN.",
+        "language": "Go",
+        "stars": 142,
+        "created_at": "2026-12-01T14:13:22Z"
+      },
+      {
+        "name": "dwisiswant0/git-coworktree",
+        "url": "https://github.com/dwisiswant0/git-coworktree",
+        "description": "git worktree, but copy-on-write on APFS, btrfs and XFS.",
+        "language": "Go",
+        "stars": 128,
+        "created_at": "2026-11-27T16:04:47Z"
+      },
+      {
+        "name": "skylink9119/DaeStudio",
+        "url": "https://github.com/skylink9119/DaeStudio",
+        "description": "DaeStudio: dae eBPF \u7ba1\u7406\u9762\u677f\uff0c\u652f\u6301 iStoreOS\u3001OpenWrt \u548c Linux\u3002",
+        "language": "Go",
+        "stars": 112,
+        "created_at": "2026-11-25T10:38:29Z"
+      },
+      {
+        "name": "haydardsx/iquji-community-ops",
+        "url": "https://github.com/haydardsx/iquji-community-ops",
+        "description": "iQuji Ops \u2014 source-available desktop deployment and server monitoring for Docker Swarm and Jenkins.",
+        "language": "Go",
+        "stars": 101,
+        "created_at": "2026-11-26T10:12:39Z"
+      }
+    ]
+  }
+}
