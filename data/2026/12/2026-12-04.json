@@ -1,0 +1,416 @@
+{
+  "date": "2026-12-04",
+  "window_start": "2026-11-27",
+  "categories": {
+    "All languages": [
+      {
+        "name": "wrong-nebula/forma",
+        "url": "https://github.com/wrong-nebula/forma",
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
+        "language": "Rust",
+        "stars": 7557,
+        "created_at": "2026-12-02T18:09:07Z"
+      },
+      {
+        "name": "nvdriver/nvdriver",
+        "url": "https://github.com/nvdriver/nvdriver",
+        "description": "",
+        "language": "Rust",
+        "stars": 6644,
+        "created_at": "2026-11-27T20:42:34Z"
+      },
+      {
+        "name": "mxhm11cr/WSM",
+        "url": "https://github.com/mxhm11cr/WSM",
+        "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+        "language": "C++",
+        "stars": 3128,
+        "created_at": "2026-12-02T08:36:55Z"
+      },
+      {
+        "name": "Nwflower/Reims-Go",
+        "url": "https://github.com/Nwflower/Reims-Go",
+        "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
+        "language": "Go",
+        "stars": 2284,
+        "created_at": "2026-11-28T10:38:22Z"
+      },
+      {
+        "name": "lobomfz/VIctory-xmem",
+        "url": "https://github.com/lobomfz/VIctory-xmem",
+        "description": "",
+        "language": "Rust",
+        "stars": 2070,
+        "created_at": "2026-11-28T02:16:43Z"
+      },
+      {
+        "name": "luka0x12/Lyra",
+        "url": "https://github.com/luka0x12/Lyra",
+        "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+        "language": "Python",
+        "stars": 1354,
+        "created_at": "2026-12-02T20:52:39Z"
+      },
+      {
+        "name": "paipiange/uncensored-nsfw-ai-zh",
+        "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+        "description": "\u65e0\u5ba1\u67e5 NSFW AI \u56fe\u50cf\u4e0e\u89c6\u9891\u5de5\u5177\u5bfc\u822a\uff08\u7b80\u4f53\u4e2d\u6587\u6c49\u5316\u7248\uff0c\u542b 54 \u6b3e\u5de5\u5177\u4e0e 8 \u6b3e\u7cbe\u9009\u6a21\u578b\u6559\u7a0b\uff0c18+\uff09",
+        "language": "HTML",
+        "stars": 1212,
+        "created_at": "2026-12-01T11:45:03Z"
+      },
+      {
+        "name": "ZiZc3/VI-Patch",
+        "url": "https://github.com/ZiZc3/VI-Patch",
+        "description": "VI patches for PS5",
+        "language": "C",
+        "stars": 1181,
+        "created_at": "2026-11-27T02:41:47Z"
+      },
+      {
+        "name": "gokayfem/glsl-studies",
+        "url": "https://github.com/gokayfem/glsl-studies",
+        "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+        "language": "GLSL",
+        "stars": 1177,
+        "created_at": "2026-11-27T09:15:43Z"
+      },
+      {
+        "name": "Wangdev0/ebti",
+        "url": "https://github.com/Wangdev0/ebti",
+        "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+        "language": "TypeScript",
+        "stars": 1161,
+        "created_at": "2026-11-30T16:12:36Z"
+      }
+    ],
+    "Python": [
+      {
+        "name": "luka0x12/Lyra",
+        "url": "https://github.com/luka0x12/Lyra",
+        "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+        "language": "Python",
+        "stars": 1354,
+        "created_at": "2026-12-02T20:52:39Z"
+      },
+      {
+        "name": "wespreadjam/openaeo",
+        "url": "https://github.com/wespreadjam/openaeo",
+        "description": "",
+        "language": "Python",
+        "stars": 902,
+        "created_at": "2026-11-29T19:24:32Z"
+      },
+      {
+        "name": "NebuSec/ArtexPot",
+        "url": "https://github.com/NebuSec/ArtexPot",
+        "description": "Honeypots that hack the hacking agent back",
+        "language": "Python",
+        "stars": 773,
+        "created_at": "2026-11-30T23:33:35Z"
+      },
+      {
+        "name": "sarvarbekabdupattoyev/dictator-win",
+        "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+        "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+        "language": "Python",
+        "stars": 751,
+        "created_at": "2026-12-03T11:33:09Z"
+      },
+      {
+        "name": "RX-003/g1-multiline-research",
+        "url": "https://github.com/RX-003/g1-multiline-research",
+        "description": "Google One \u591a\u5546\u54c1\u8ba2\u9605\u94fe\u8def\u590d\u73b0\u7b14\u8bb0\uff1a\u64cd\u4f5c\u624b\u518c + \u8e29\u5751\u6e05\u5355",
+        "language": "Python",
+        "stars": 729,
+        "created_at": "2026-12-03T15:07:52Z"
+      },
+      {
+        "name": "Root0ne/gguf-radar",
+        "url": "https://github.com/Root0ne/gguf-radar",
+        "description": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+        "language": "Python",
+        "stars": 677,
+        "created_at": "2026-11-27T16:43:35Z"
+      },
+      {
+        "name": "LumineResearch/Lumine2",
+        "url": "https://github.com/LumineResearch/Lumine2",
+        "description": "",
+        "language": "Python",
+        "stars": 604,
+        "created_at": "2026-11-30T13:16:58Z"
+      },
+      {
+        "name": "forguse/ref-to-pptx-skill",
+        "url": "https://github.com/forguse/ref-to-pptx-skill",
+        "description": "Ref-to-PPTX \u00b7 \u4ece\u89c6\u89c9\u53c2\u8003\u62c6\u89e3\u5230\u53ef\u7f16\u8f91 PowerPoint \u7684\u5236\u4f5c Skill",
+        "language": "Python",
+        "stars": 556,
+        "created_at": "2026-11-28T02:11:59Z"
+      },
+      {
+        "name": "seeARMS/keystone",
+        "url": "https://github.com/seeARMS/keystone",
+        "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+        "language": "Python",
+        "stars": 547,
+        "created_at": "2026-12-01T19:40:17Z"
+      },
+      {
+        "name": "xuliang2024/wechat-notify-agent",
+        "url": "https://github.com/xuliang2024/wechat-notify-agent",
+        "description": "\u4f01\u4e1a\u5fae\u4fe1\u63a8\u9001\u4e0e\u5fae\u4fe1\u901a\u77e5\u7f51\u5173\uff08Server\u9171 / PushPlus \u5f00\u6e90\u66ff\u4ee3\uff09\u2014 Claude Code / AI Agent \u4e00\u6761 HTTP \u53d1\u6d88\u606f\u76f4\u8fbe\u4e2a\u4eba\u5fae\u4fe1 | Self-hosted WeCom / WeChat notification & push gateway",
+        "language": "Python",
+        "stars": 392,
+        "created_at": "2026-11-30T09:07:21Z"
+      }
+    ],
+    "TypeScript": [
+      {
+        "name": "Wangdev0/ebti",
+        "url": "https://github.com/Wangdev0/ebti",
+        "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+        "language": "TypeScript",
+        "stars": 1161,
+        "created_at": "2026-11-30T16:12:36Z"
+      },
+      {
+        "name": "antfu/img-auto-parallax",
+        "url": "https://github.com/antfu/img-auto-parallax",
+        "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+        "language": "TypeScript",
+        "stars": 891,
+        "created_at": "2026-11-30T07:59:14Z"
+      },
+      {
+        "name": "firecrawl/yoji",
+        "url": "https://github.com/firecrawl/yoji",
+        "description": "yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.",
+        "language": "TypeScript",
+        "stars": 610,
+        "created_at": "2026-11-27T22:17:06Z"
+      },
+      {
+        "name": "tshadofr/Leila",
+        "url": "https://github.com/tshadofr/Leila",
+        "description": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher.",
+        "language": "TypeScript",
+        "stars": 549,
+        "created_at": "2026-11-28T18:09:03Z"
+      },
+      {
+        "name": "theNetworkChuck/the-burrow",
+        "url": "https://github.com/theNetworkChuck/the-burrow",
+        "description": "A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.",
+        "language": "TypeScript",
+        "stars": 274,
+        "created_at": "2026-12-01T02:06:24Z"
+      },
+      {
+        "name": "RinNguyens/vnlogos",
+        "url": "https://github.com/RinNguyens/vnlogos",
+        "description": "Logos of Vietnamese banks and merchant brands, with colours, statement spellings and MCCs. npx CLI, npm package, React components and a shadcn registry.",
+        "language": "TypeScript",
+        "stars": 253,
+        "created_at": "2026-11-28T11:40:30Z"
+      },
+      {
+        "name": "flatwhiteflow/flatwhite-ha",
+        "url": "https://github.com/flatwhiteflow/flatwhite-ha",
+        "description": "Flatwhite: a Liquid Glass dashboard for Home Assistant, with glass panels, one moving light, and rich cards for lights, music, coffee, TV, dishwasher, Tesla and robot vacuums.",
+        "language": "TypeScript",
+        "stars": 227,
+        "created_at": "2026-11-29T13:39:27Z"
+      },
+      {
+        "name": "Donglai-Wang/scholar-board",
+        "url": "https://github.com/Donglai-Wang/scholar-board",
+        "description": "\u61c2\u4f60\u8bfe\u7a0b\u7684 AI \u5b66\u4e60\u526f\u9a7e \u00b7 AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
+        "language": "TypeScript",
+        "stars": 219,
+        "created_at": "2026-11-30T11:44:24Z"
+      },
+      {
+        "name": "joeseesun/qiaomu-ui-learn-agy",
+        "url": "https://github.com/joeseesun/qiaomu-ui-learn-agy",
+        "description": "\u4e54\u6728 UI \u5b66\u4e60 Antigravity \u63d2\u4ef6\uff1a13,500+ \u771f\u5b9e\u8bbe\u8ba1\u56fe\u5e93\u300162 \u4e2a\u4ea4\u4e92\u7ec4\u4ef6\u8bcd\u5178\u300144 \u79cd\u89c6\u89c9\u98ce\u683c\u4e0e Vibe Coding \u590d\u523b\u5de5\u4f5c\u53f0 | Qiaomu UI Learn for Antigravity: 13,500+ designs, 62 interactive UI entries, 44 style presets & Vibe Coding studio.",
+        "language": "TypeScript",
+        "stars": 183,
+        "created_at": "2026-11-30T06:12:21Z"
+      },
+      {
+        "name": "kitlangton/effect-institute",
+        "url": "https://github.com/kitlangton/effect-institute",
+        "description": "Strange, semi-interactive, voice-narrated lessons for learning Effect. Built with Effect v4.",
+        "language": "TypeScript",
+        "stars": 162,
+        "created_at": "2026-11-27T18:15:18Z"
+      }
+    ],
+    "Rust": [
+      {
+        "name": "wrong-nebula/forma",
+        "url": "https://github.com/wrong-nebula/forma",
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
+        "language": "Rust",
+        "stars": 7557,
+        "created_at": "2026-12-02T18:09:07Z"
+      },
+      {
+        "name": "nvdriver/nvdriver",
+        "url": "https://github.com/nvdriver/nvdriver",
+        "description": "",
+        "language": "Rust",
+        "stars": 6644,
+        "created_at": "2026-11-27T20:42:34Z"
+      },
+      {
+        "name": "lobomfz/VIctory-xmem",
+        "url": "https://github.com/lobomfz/VIctory-xmem",
+        "description": "",
+        "language": "Rust",
+        "stars": 2070,
+        "created_at": "2026-11-28T02:16:43Z"
+      },
+      {
+        "name": "DEEIX-AI/cpui",
+        "url": "https://github.com/DEEIX-AI/cpui",
+        "description": "Native desktop apps in Rust, rendered on the CPU.",
+        "language": "Rust",
+        "stars": 965,
+        "created_at": "2026-11-28T09:44:59Z"
+      },
+      {
+        "name": "dazacode/vilauncher",
+        "url": "https://github.com/dazacode/vilauncher",
+        "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
+        "language": "Rust",
+        "stars": 960,
+        "created_at": "2026-11-27T01:11:31Z"
+      },
+      {
+        "name": "ReTerryDavis/ReVIctory",
+        "url": "https://github.com/ReTerryDavis/ReVIctory",
+        "description": "",
+        "language": "Rust",
+        "stars": 878,
+        "created_at": "2026-11-27T20:34:18Z"
+      },
+      {
+        "name": "finiteloop/truss",
+        "url": "https://github.com/finiteloop/truss",
+        "description": "Truss is a programming language designed for agent-written software",
+        "language": "Rust",
+        "stars": 821,
+        "created_at": "2026-11-30T05:06:40Z"
+      },
+      {
+        "name": "vix0e0e/VIctory-LITE",
+        "url": "https://github.com/vix0e0e/VIctory-LITE",
+        "description": "VIctory LITE \u2014 VIctory fork optimized for 4 GB VRAM GPUs and 16 GB RAM (native 1080p menus/loading, low SHARED footprint, fast scene streaming)",
+        "language": "Rust",
+        "stars": 471,
+        "created_at": "2026-11-27T22:52:49Z"
+      },
+      {
+        "name": "VRonGitHub/RustCord",
+        "url": "https://github.com/VRonGitHub/RustCord",
+        "description": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.",
+        "language": "Rust",
+        "stars": 443,
+        "created_at": "2026-12-02T18:00:25Z"
+      },
+      {
+        "name": "itsthecsguy/ratchet",
+        "url": "https://github.com/itsthecsguy/ratchet",
+        "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+        "language": "Rust",
+        "stars": 393,
+        "created_at": "2026-11-28T03:22:29Z"
+      }
+    ],
+    "Go": [
+      {
+        "name": "Nwflower/Reims-Go",
+        "url": "https://github.com/Nwflower/Reims-Go",
+        "description": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
+        "language": "Go",
+        "stars": 2284,
+        "created_at": "2026-11-28T10:38:22Z"
+      },
+      {
+        "name": "Futureppo/fuck_baidunetdisk",
+        "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+        "description": "\u53bb\u4f60\u5988\u7684\u9650\u901f\uff0c\u767e\u5ea6\u7f51\u76d8\u4e0d\u9650\u901f\u4e0b\u8f7d\uff01",
+        "language": "Go",
+        "stars": 941,
+        "created_at": "2026-11-30T11:52:19Z"
+      },
+      {
+        "name": "fzakaria/tabernetes",
+        "url": "https://github.com/fzakaria/tabernetes",
+        "description": "A Kubernetes cluster whose nodes are browser tabs",
+        "language": "Go",
+        "stars": 363,
+        "created_at": "2026-11-27T00:55:00Z"
+      },
+      {
+        "name": "CodeGeek04/agent-desktop-fleet",
+        "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+        "description": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
+        "language": "Go",
+        "stars": 259,
+        "created_at": "2026-11-27T12:19:13Z"
+      },
+      {
+        "name": "Licoy/huncrow",
+        "url": "https://github.com/Licoy/huncrow",
+        "description": "A fast, lightweight code editor rendered purely in native Go (no WebView) for macOS, Windows and Linux, with built-in LSP, Git graph, Markdown preview and terminal. | \u57fa\u4e8e\u7eaf Go \u539f\u751f\u6e32\u67d3\u3001\u65e0 WebView \u7684\u8f7b\u91cf\u6781\u901f\u8de8\u5e73\u53f0\u4ee3\u7801\u7f16\u8f91\u5668\uff0c\u5185\u7f6e LSP\u3001Git \u56fe\u8c31\u3001Markdown \u9884\u89c8\u4e0e\u96c6\u6210\u7ec8\u7aef\u3002",
+        "language": "Go",
+        "stars": 160,
+        "created_at": "2026-11-30T08:05:57Z"
+      },
+      {
+        "name": "rohamrajabzadeh/raspberry-vpn",
+        "url": "https://github.com/rohamrajabzadeh/raspberry-vpn",
+        "description": "Turn a Raspberry Pi into a WiFi access point that sends everything through a VPN. Web panel, kill switch, Double VPN.",
+        "language": "Go",
+        "stars": 152,
+        "created_at": "2026-12-01T14:13:22Z"
+      },
+      {
+        "name": "dwisiswant0/git-coworktree",
+        "url": "https://github.com/dwisiswant0/git-coworktree",
+        "description": "git worktree, but copy-on-write on APFS, btrfs and XFS.",
+        "language": "Go",
+        "stars": 137,
+        "created_at": "2026-11-27T16:04:47Z"
+      },
+      {
+        "name": "minhdevtry/agy-byom",
+        "url": "https://github.com/minhdevtry/agy-byom",
+        "description": "BYOM / BYOK for Google Antigravity \u2014 add custom OpenAI-compatible & Anthropic models (OpenRouter, DeepSeek, Ollama, vLLM) to the model picker and Executor slot, side-by-side with native Gemini/Claude/GPT. Local gateway, zero OAuth interference. Linux/macOS/Windows.",
+        "language": "Go",
+        "stars": 128,
+        "created_at": "2026-11-29T17:45:21Z"
+      },
+      {
+        "name": "Bestbow35/rackward",
+        "url": "https://github.com/Bestbow35/rackward",
+        "description": "Self-hosted homelab discovery: a live network map down to the switch port, racks, change tracking, service checks, health, backups and alerts. One self-contained binary.",
+        "language": "Go",
+        "stars": 67,
+        "created_at": "2026-11-29T18:44:27Z"
+      },
+      {
+        "name": "mroyyan/josjis",
+        "url": "https://github.com/mroyyan/josjis",
+        "description": "Blazingly light, security-first server panel that installs empty. One Go binary, 2FA, tamper-evident audit log, runs on a 256 MB VPS.",
+        "language": "Go",
+        "stars": 62,
+        "created_at": "2026-12-01T09:21:31Z"
+      }
+    ]
+  }
+}
