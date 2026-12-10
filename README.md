@@ -2,24 +2,24 @@
 
 A weekday archive of the fastest-rising **new** GitHub repositories (created in the last 7 days, ranked by stars), collected automatically by GitHub Actions.
 
-**Last updated:** 2026-12-09 · **Days archived:** 65
+**Last updated:** 2026-12-10 · **Days archived:** 66
 
 ## Today's top new repos
 
 | # | Repo | ⭐ | Description |
 |---|---|---|---|
-| 1 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 13,981 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blend... |
-| 2 | [larpcity/larp](https://github.com/larpcity/larp) | 12,027 | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (comm... |
-| 3 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | 5,759 | Run macOS applications on your Windows desktop, with a background runtime and integrated app wind... |
-| 4 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 3,560 | Game-Anything: Play Games. Learn Anything |
-| 5 | [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) | 2,369 |  |
-| 6 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | 1,945 | An Agent Skill for making pixel art games and animations |
-| 7 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | 1,874 | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX ... |
-| 8 | [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) | 1,405 | Open collection of machine-checked mathematical and computer science formalizations in Lean 4 |
-| 9 | [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows) | 1,289 | Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendere... |
-| 10 | [sai2fast/zword](https://github.com/sai2fast/zword) | 1,273 | The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every an... |
+| 1 | [larpcity/larp](https://github.com/larpcity/larp) | 14,475 | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (comm... |
+| 2 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 5,049 | Game-Anything: Play Games. Learn Anything |
+| 3 | [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | 3,872 | Curated list of awesome Claude trading resources. |
+| 4 | [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) | 2,694 |  |
+| 5 | [Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron) | 2,446 |  |
+| 6 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | 2,292 | An Agent Skill for making pixel art games and animations |
+| 7 | [tiann/iDroid](https://github.com/tiann/iDroid) | 2,038 |  |
+| 8 | [sai2fast/zword](https://github.com/sai2fast/zword) | 1,915 | The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every an... |
+| 9 | [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) | 1,697 | Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rus... |
+| 10 | [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows) | 1,605 | Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendere... |
 
-More languages: [`data/2026/12/2026-12-09.md`](data/2026/12/2026-12-09.md)
+More languages: [`data/2026/12/2026-12-10.md`](data/2026/12/2026-12-10.md)
 
 ## How it works
 
