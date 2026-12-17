@@ -2,24 +2,24 @@
 
 A weekday archive of the fastest-rising **new** GitHub repositories (created in the last 7 days, ranked by stars), collected automatically by GitHub Actions.
 
-**Last updated:** 2026-12-16 · **Days archived:** 70
+**Last updated:** 2026-12-17 · **Days archived:** 71
 
 ## Today's top new repos
 
 | # | Repo | ⭐ | Description |
 |---|---|---|---|
-| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 17,801 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS... |
-| 2 | [tiann/iDroid](https://github.com/tiann/iDroid) | 14,712 | Open an app. You're in iOS. |
-| 3 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 7,155 | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ... |
-| 4 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | 4,045 | The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any t... |
-| 5 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | 3,535 | LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 |
-| 6 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | 3,040 | Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free... |
-| 7 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | 2,917 | ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A l... |
-| 8 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | 2,694 | The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your des... |
-| 9 | [anomalyco/blood](https://github.com/anomalyco/blood) | 2,257 | A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-... |
-| 10 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 2,095 | Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to ... |
+| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 24,815 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS... |
+| 2 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 7,351 | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ... |
+| 3 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | 4,582 | The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your des... |
+| 4 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | 3,724 | ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A l... |
+| 5 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | 3,124 | Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free... |
+| 6 | [anomalyco/blood](https://github.com/anomalyco/blood) | 2,355 | A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-... |
+| 7 | [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) | 2,290 |  |
+| 8 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 2,187 | Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to ... |
+| 9 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | 2,094 | Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, ... |
+| 10 | [anomalyco/tear](https://github.com/anomalyco/tear) | 1,993 | Deterministic simulation and model-based testing. Verify your code. |
 
-More languages: [`data/2026/12/2026-12-16.md`](data/2026/12/2026-12-16.md)
+More languages: [`data/2026/12/2026-12-17.md`](data/2026/12/2026-12-17.md)
 
 ## How it works
 
