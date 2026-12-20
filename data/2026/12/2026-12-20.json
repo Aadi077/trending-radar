@@ -1,0 +1,416 @@
+{
+  "date": "2026-12-20",
+  "window_start": "2026-12-13",
+  "categories": {
+    "All languages": [
+      {
+        "name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "language": "Python",
+        "stars": 35715,
+        "created_at": "2026-12-15T00:03:35Z"
+      },
+      {
+        "name": "anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "description": "",
+        "language": "Rust",
+        "stars": 24835,
+        "created_at": "2026-12-17T15:10:54Z"
+      },
+      {
+        "name": "the-shop/mitnc",
+        "url": "https://github.com/the-shop/mitnc",
+        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+        "language": null,
+        "stars": 10704,
+        "created_at": "2026-12-19T13:24:49Z"
+      },
+      {
+        "name": "jonathanmuller/NoModem",
+        "url": "https://github.com/jonathanmuller/NoModem",
+        "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+        "language": "C",
+        "stars": 7203,
+        "created_at": "2026-12-17T08:51:46Z"
+      },
+      {
+        "name": "saadkamal/opensky",
+        "url": "https://github.com/saadkamal/opensky",
+        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+        "language": "JavaScript",
+        "stars": 6517,
+        "created_at": "2026-12-14T22:23:08Z"
+      },
+      {
+        "name": "azakhary/humanoit",
+        "url": "https://github.com/azakhary/humanoit",
+        "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+        "language": "JavaScript",
+        "stars": 5245,
+        "created_at": "2026-12-15T16:09:30Z"
+      },
+      {
+        "name": "lymvista/DeskDive",
+        "url": "https://github.com/lymvista/DeskDive",
+        "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+        "language": "Rust",
+        "stars": 4392,
+        "created_at": "2026-12-15T09:45:49Z"
+      },
+      {
+        "name": "SirilLM/siri-llm",
+        "url": "https://github.com/SirilLM/siri-llm",
+        "description": "Siri \u5927\u6a21\u578b\uff1a\u628a Siri \u7684\u901a\u7528\u95ee\u7b54\u548c\u753b\u56fe\u6539\u6210\u4f60\u81ea\u5df1\u7684\u5927\u6a21\u578b",
+        "language": "JavaScript",
+        "stars": 2380,
+        "created_at": "2026-12-16T14:01:50Z"
+      },
+      {
+        "name": "Bndrwe/bob",
+        "url": "https://github.com/Bndrwe/bob",
+        "description": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
+        "language": "Python",
+        "stars": 2237,
+        "created_at": "2026-12-18T20:56:48Z"
+      },
+      {
+        "name": "emberian/swarmholler",
+        "url": "https://github.com/emberian/swarmholler",
+        "description": "Search Anna\u2019s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+        "language": "Python",
+        "stars": 1889,
+        "created_at": "2026-12-16T21:24:57Z"
+      }
+    ],
+    "Python": [
+      {
+        "name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "language": "Python",
+        "stars": 35715,
+        "created_at": "2026-12-15T00:03:35Z"
+      },
+      {
+        "name": "Bndrwe/bob",
+        "url": "https://github.com/Bndrwe/bob",
+        "description": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
+        "language": "Python",
+        "stars": 2237,
+        "created_at": "2026-12-18T20:56:48Z"
+      },
+      {
+        "name": "emberian/swarmholler",
+        "url": "https://github.com/emberian/swarmholler",
+        "description": "Search Anna\u2019s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+        "language": "Python",
+        "stars": 1889,
+        "created_at": "2026-12-16T21:24:57Z"
+      },
+      {
+        "name": "TiElixir/blender-anything",
+        "url": "https://github.com/TiElixir/blender-anything",
+        "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+        "language": "Python",
+        "stars": 1516,
+        "created_at": "2026-12-16T12:56:18Z"
+      },
+      {
+        "name": "khanhduytran0/3uFPSync",
+        "url": "https://github.com/khanhduytran0/3uFPSync",
+        "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+        "language": "Python",
+        "stars": 1439,
+        "created_at": "2026-12-19T10:07:18Z"
+      },
+      {
+        "name": "cayden970207/nb3-pixel-character-craft",
+        "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+        "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+        "language": "Python",
+        "stars": 1295,
+        "created_at": "2026-12-13T03:00:55Z"
+      },
+      {
+        "name": "xzx34/PaperDraw",
+        "url": "https://github.com/xzx34/PaperDraw",
+        "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+        "language": "Python",
+        "stars": 987,
+        "created_at": "2026-12-16T21:50:17Z"
+      },
+      {
+        "name": "vanwayplus/open_solved_jepa",
+        "url": "https://github.com/vanwayplus/open_solved_jepa",
+        "description": "Open 'Solved JEPA'",
+        "language": "Python",
+        "stars": 876,
+        "created_at": "2026-12-14T12:38:15Z"
+      },
+      {
+        "name": "naklecha/caramel-2",
+        "url": "https://github.com/naklecha/caramel-2",
+        "description": "Caramel-2, a voice model that runs on your MacBook",
+        "language": "Python",
+        "stars": 804,
+        "created_at": "2026-12-16T01:37:29Z"
+      },
+      {
+        "name": "ds-kimi/keytremor",
+        "url": "https://github.com/ds-kimi/keytremor",
+        "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+        "language": "Python",
+        "stars": 769,
+        "created_at": "2026-12-14T05:09:41Z"
+      }
+    ],
+    "TypeScript": [
+      {
+        "name": "nexu-io/opentv",
+        "url": "https://github.com/nexu-io/opentv",
+        "description": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, \u7ea2\u679c & TikTok.",
+        "language": "TypeScript",
+        "stars": 1734,
+        "created_at": "2026-12-14T16:35:31Z"
+      },
+      {
+        "name": "xuliang2024/lowb",
+        "url": "https://github.com/xuliang2024/lowb",
+        "description": "AI \u8ba2\u9605\u5361\u7f51\u6bd4\u4ef7\u3001\u81ea\u52a9\u5c0f\u5e97\u884c\u60c5\u4e0e API \u4e2d\u8f6c\u7ad9\u76d1\u63a7\u96f7\u8fbe\uff08lowb.cc\uff09\uff1a\u805a\u5408 1,400+ \u5361\u7f51/\u53d1\u5361\u7ad9 39,500+ \u5546\u54c1\u62a5\u4ef7\uff0c\u5bf9\u6bd4 ChatGPT Plus/Pro\u3001Claude\u3001Gemini\u3001Grok\u3001Cursor \u6709\u8d27\u6700\u4f4e\u4ef7\u300190 \u5929\u4ef7\u683c\u5386\u53f2\u4e0e 170+ API \u4e2d\u8f6c\u7ad9\u53ef\u7528\u7387\uff0c\u5185\u7f6e AI Agent \u91c7\u8d2d CLI\u3002AI subscription & API relay price comparison tracker.",
+        "language": "TypeScript",
+        "stars": 845,
+        "created_at": "2026-12-16T14:46:24Z"
+      },
+      {
+        "name": "A7s-AI/a7s-builder",
+        "url": "https://github.com/A7s-AI/a7s-builder",
+        "description": "Wish-driven coding for production-grade products \u2014 Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
+        "language": "TypeScript",
+        "stars": 702,
+        "created_at": "2026-12-14T15:33:41Z"
+      },
+      {
+        "name": "felixpy/tailfin",
+        "url": "https://github.com/felixpy/tailfin",
+        "description": "A WebGPU flight simulator for the browser. Explore Earth, change the weather, and share your favorite flights.",
+        "language": "TypeScript",
+        "stars": 516,
+        "created_at": "2026-12-13T13:28:57Z"
+      },
+      {
+        "name": "Sudhendra/pretrain-index",
+        "url": "https://github.com/Sudhendra/pretrain-index",
+        "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+        "language": "TypeScript",
+        "stars": 471,
+        "created_at": "2026-12-19T21:14:14Z"
+      },
+      {
+        "name": "wesbos/freshbos",
+        "url": "https://github.com/wesbos/freshbos",
+        "description": "Self-hosted invoicing and accounting software for Freshbooks refugees",
+        "language": "TypeScript",
+        "stars": 404,
+        "created_at": "2026-12-16T19:32:11Z"
+      },
+      {
+        "name": "current/matter",
+        "url": "https://github.com/current/matter",
+        "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+        "language": "TypeScript",
+        "stars": 331,
+        "created_at": "2026-12-15T01:23:47Z"
+      },
+      {
+        "name": "openwaka/openwaka",
+        "url": "https://github.com/openwaka/openwaka",
+        "description": "Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to Viktor.",
+        "language": "TypeScript",
+        "stars": 271,
+        "created_at": "2026-12-14T07:22:55Z"
+      },
+      {
+        "name": "vibegameengine/mesh-2-hair",
+        "url": "https://github.com/vibegameengine/mesh-2-hair",
+        "description": "Mesh to hair",
+        "language": "TypeScript",
+        "stars": 259,
+        "created_at": "2026-12-14T18:58:09Z"
+      },
+      {
+        "name": "wy51ai/weduboard",
+        "url": "https://github.com/wy51ai/weduboard",
+        "description": "",
+        "language": "TypeScript",
+        "stars": 255,
+        "created_at": "2026-12-17T02:42:39Z"
+      }
+    ],
+    "Rust": [
+      {
+        "name": "anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "description": "",
+        "language": "Rust",
+        "stars": 24835,
+        "created_at": "2026-12-17T15:10:54Z"
+      },
+      {
+        "name": "lymvista/DeskDive",
+        "url": "https://github.com/lymvista/DeskDive",
+        "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+        "language": "Rust",
+        "stars": 4392,
+        "created_at": "2026-12-15T09:45:49Z"
+      },
+      {
+        "name": "rustyardorg/rustyard",
+        "url": "https://github.com/rustyardorg/rustyard",
+        "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+        "language": "Rust",
+        "stars": 854,
+        "created_at": "2026-12-14T13:17:13Z"
+      },
+      {
+        "name": "aliumutidiz/frame-rust",
+        "url": "https://github.com/aliumutidiz/frame-rust",
+        "description": "Lightweight Windows 10/11 live wallpaper engine in Rust \u2014 supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.",
+        "language": "Rust",
+        "stars": 567,
+        "created_at": "2026-12-13T16:05:35Z"
+      },
+      {
+        "name": "sarika-app/audio-imperia-nucleus-lite",
+        "url": "https://github.com/sarika-app/audio-imperia-nucleus-lite",
+        "description": "Audio Imperia Nucleus Lite; orchestral sample library for the Windows desktop; compact string, brass and woodwind sections, cinematic percussion and hybrid textures. Film and game composers.",
+        "language": "Rust",
+        "stars": 401,
+        "created_at": "2026-12-15T22:53:35Z"
+      },
+      {
+        "name": "Web-lake/clo-enterprise-2026",
+        "url": "https://github.com/Web-lake/clo-enterprise-2026",
+        "description": "Clo Enterprise 2026 is an enterprise document management suite for Windows. Supports audit trails, role-based permissions and PDF export.",
+        "language": "Rust",
+        "stars": 401,
+        "created_at": "2026-12-15T22:16:56Z"
+      },
+      {
+        "name": "tc3lik/tracktion-biotek-3",
+        "url": "https://github.com/tc3lik/tracktion-biotek-3",
+        "description": "Tracktion Biotek 3 is a software synthesizer that combines sample playback with subtractive and FM synthesis for sound design.",
+        "language": "Rust",
+        "stars": 399,
+        "created_at": "2026-12-15T23:18:38Z"
+      },
+      {
+        "name": "bobbybell93/cyberlink-director-suite-365",
+        "url": "https://github.com/bobbybell93/cyberlink-director-suite-365",
+        "description": "Cyberlink Director Suite 365 is an all-in-one video and photo editing suite for Windows. Includes PowerDirector, PhotoDirector, AudioDirector and ColorDirector with 360-degree editing, multi-cam and keyframe controls.",
+        "language": "Rust",
+        "stars": 399,
+        "created_at": "2026-12-15T23:03:11Z"
+      },
+      {
+        "name": "Corisl32/avid-pro-tools-sibelius-ultimate",
+        "url": "https://github.com/Corisl32/avid-pro-tools-sibelius-ultimate",
+        "description": "Avid Pro Tools Sibelius Ultimate; music notation and score engraving software for Windows desktop; staff notation editing, MIDI playback and layout publishing. Composers, arrangers and music educators.",
+        "language": "Rust",
+        "stars": 399,
+        "created_at": "2026-12-15T22:49:17Z"
+      },
+      {
+        "name": "arkadyteam/tracktion-hyperion",
+        "url": "https://github.com/arkadyteam/tracktion-hyperion",
+        "description": "Tracktion Hyperion is a polyspectral synthesizer plugin for Windows DAWs. Includes spectral resynthesis, additive waveform editing and multi-layer modulation routing.",
+        "language": "Rust",
+        "stars": 399,
+        "created_at": "2026-12-15T22:53:08Z"
+      }
+    ],
+    "Go": [
+      {
+        "name": "web-casa/divemakeup",
+        "url": "https://github.com/web-casa/divemakeup",
+        "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+        "language": "Go",
+        "stars": 1166,
+        "created_at": "2026-12-17T04:27:51Z"
+      },
+      {
+        "name": "icodehq/icode-dive",
+        "url": "https://github.com/icodehq/icode-dive",
+        "description": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
+        "language": "Go",
+        "stars": 570,
+        "created_at": "2026-12-15T07:17:07Z"
+      },
+      {
+        "name": "KJGX66F/HomeGuardian",
+        "url": "https://github.com/KJGX66F/HomeGuardian",
+        "description": "\u4f4f\u5b85\u5b88\u62a4\uff1aWARP MASQUE + \u5bb6\u5bbd\u4f4f\u5b85IP\u94fe\u5f0f\u5b88\u62a4\uff0c\u53cc\u8fde\u63a5\u3001\u667a\u80fd\u5206\u6d41\u3001\u672c\u673a\u96f6\u65e5\u5fd7",
+        "language": "Go",
+        "stars": 278,
+        "created_at": "2026-12-13T13:19:44Z"
+      },
+      {
+        "name": "manifold-security/chicane",
+        "url": "https://github.com/manifold-security/chicane",
+        "description": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
+        "language": "Go",
+        "stars": 156,
+        "created_at": "2026-12-17T10:51:39Z"
+      },
+      {
+        "name": "rtgdgh/Terraform-Provider-K8sconnect",
+        "url": "https://github.com/rtgdgh/Terraform-Provider-K8sconnect",
+        "description": "Bootstrap Kubernetes clusters and workloads in a single terraform apply. Surgical patching of existing resources. Multi-cluster support. Powered by Server-Side\u2026",
+        "language": "Go",
+        "stars": 69,
+        "created_at": "2026-12-15T13:59:49Z"
+      },
+      {
+        "name": "x500x/local-mcp-go",
+        "url": "https://github.com/x500x/local-mcp-go",
+        "description": "ssesweb/local-mcp \u7684\u7eaf Go \u8bed\u8a00\u4e8c\u6539\u7248\uff08\u96f6 CGo \u5355\u4e8c\u8fdb\u5236\u3001\u8de8\u5e73\u53f0\u684c\u9762\u63a7\u5236\u3001\u516c\u7f51\u96a7\u9053\u4e0e\u6781\u7b80 Web \u7ba1\u7406\u53f0\uff0cApache-2.0\uff09",
+        "language": "Go",
+        "stars": 63,
+        "created_at": "2026-12-14T04:01:25Z"
+      },
+      {
+        "name": "Doortrosteal/makemkv-bluray-dvd-ripper",
+        "url": "https://github.com/Doortrosteal/makemkv-bluray-dvd-ripper",
+        "description": "MakeMKV Blu-ray DVD Ripper is a media conversion utility that reads physical Blu-ray and DVD discs and remuxes video, audio, and subtitle tracks into lossless MKV files without re-encoding. Home theater enthusiasts and digital archivists use it to back up personal disc collections and stream original-quality media across network players.",
+        "language": "Go",
+        "stars": 63,
+        "created_at": "2026-12-15T19:59:52Z"
+      },
+      {
+        "name": "browser-use/factory",
+        "url": "https://github.com/browser-use/factory",
+        "description": "Open Factory: a team of AI coding agents run as a small software factory, with a web app for people to file tasks, answer cards and approve steps.",
+        "language": "Go",
+        "stars": 60,
+        "created_at": "2026-12-14T08:48:59Z"
+      },
+      {
+        "name": "clawpai/CDT-ecs",
+        "url": "https://github.com/clawpai/CDT-ecs",
+        "description": "\u963f\u91cc\u4e91 ECS & CDT \u667a\u80fd\u6d41\u91cf\u5b88\u536b\u4e0e\u591a\u673a\u7f16\u6392\u63a7\u5236\u53f0 \u2014 \u4e09\u53e3\u5f84\u6d41\u91cf\u7194\u65ad \u00b7 4\u6b65\u65e0\u635f\u6362EIP(\u542b\u5171\u4eab\u5e26\u5bbd\u5305) \u00b7 \u65f6\u523b\u8868/\u6309\u6708\u6362\u73ed \u00b7 \u5355\u673a\u4fdd\u6d3b \u00b7 \u591a\u57df\u540dDNS \u00b7 \u72ec\u7acbBark\u63a8\u9001",
+        "language": "Go",
+        "stars": 57,
+        "created_at": "2026-12-17T14:11:24Z"
+      },
+      {
+        "name": "ThreeDotsLabs/bento",
+        "url": "https://github.com/ThreeDotsLabs/bento",
+        "description": "An agent multiplexer and a full IDE in one window",
+        "language": "Go",
+        "stars": 55,
+        "created_at": "2026-12-17T16:37:42Z"
+      }
+    ]
+  }
+}
