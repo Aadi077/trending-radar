@@ -1,0 +1,416 @@
+{
+  "date": "2026-12-23",
+  "window_start": "2026-12-16",
+  "categories": {
+    "All languages": [
+      {
+        "name": "anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "description": "",
+        "language": "Rust",
+        "stars": 32301,
+        "created_at": "2026-12-17T15:10:54Z"
+      },
+      {
+        "name": "the-shop/mitnc",
+        "url": "https://github.com/the-shop/mitnc",
+        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+        "language": null,
+        "stars": 23352,
+        "created_at": "2026-12-19T13:24:49Z"
+      },
+      {
+        "name": "jonathanmuller/NoModem",
+        "url": "https://github.com/jonathanmuller/NoModem",
+        "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+        "language": "C",
+        "stars": 10983,
+        "created_at": "2026-12-17T08:51:46Z"
+      },
+      {
+        "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+        "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+        "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+        "language": "C++",
+        "stars": 3518,
+        "created_at": "2026-12-16T14:12:21Z"
+      },
+      {
+        "name": "21ar/open-ui",
+        "url": "https://github.com/21ar/open-ui",
+        "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+        "language": "Python",
+        "stars": 3481,
+        "created_at": "2026-12-21T06:15:06Z"
+      },
+      {
+        "name": "Bndrwe/bob",
+        "url": "https://github.com/Bndrwe/bob",
+        "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+        "language": "Python",
+        "stars": 3422,
+        "created_at": "2026-12-18T20:56:48Z"
+      },
+      {
+        "name": "SirilLM/siri-llm",
+        "url": "https://github.com/SirilLM/siri-llm",
+        "description": "Siri \u5927\u6a21\u578b\uff1a\u628a Siri \u7684\u901a\u7528\u95ee\u7b54\u548c\u753b\u56fe\u6539\u6210\u4f60\u81ea\u5df1\u7684\u5927\u6a21\u578b",
+        "language": "JavaScript",
+        "stars": 2699,
+        "created_at": "2026-12-16T14:01:50Z"
+      },
+      {
+        "name": "emberian/swarmholler",
+        "url": "https://github.com/emberian/swarmholler",
+        "description": "Search Anna\u2019s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+        "language": "Python",
+        "stars": 2533,
+        "created_at": "2026-12-16T21:24:57Z"
+      },
+      {
+        "name": "julianpatrick73/Anime-AI-Image-Video-Generator",
+        "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+        "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+        "language": "Python",
+        "stars": 2241,
+        "created_at": "2026-12-17T18:51:24Z"
+      },
+      {
+        "name": "khanhduytran0/3uFPSync",
+        "url": "https://github.com/khanhduytran0/3uFPSync",
+        "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+        "language": "Python",
+        "stars": 2079,
+        "created_at": "2026-12-19T10:07:18Z"
+      }
+    ],
+    "Python": [
+      {
+        "name": "21ar/open-ui",
+        "url": "https://github.com/21ar/open-ui",
+        "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+        "language": "Python",
+        "stars": 3481,
+        "created_at": "2026-12-21T06:15:06Z"
+      },
+      {
+        "name": "Bndrwe/bob",
+        "url": "https://github.com/Bndrwe/bob",
+        "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+        "language": "Python",
+        "stars": 3422,
+        "created_at": "2026-12-18T20:56:48Z"
+      },
+      {
+        "name": "emberian/swarmholler",
+        "url": "https://github.com/emberian/swarmholler",
+        "description": "Search Anna\u2019s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+        "language": "Python",
+        "stars": 2533,
+        "created_at": "2026-12-16T21:24:57Z"
+      },
+      {
+        "name": "julianpatrick73/Anime-AI-Image-Video-Generator",
+        "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+        "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+        "language": "Python",
+        "stars": 2241,
+        "created_at": "2026-12-17T18:51:24Z"
+      },
+      {
+        "name": "khanhduytran0/3uFPSync",
+        "url": "https://github.com/khanhduytran0/3uFPSync",
+        "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+        "language": "Python",
+        "stars": 2079,
+        "created_at": "2026-12-19T10:07:18Z"
+      },
+      {
+        "name": "TiElixir/blender-anything",
+        "url": "https://github.com/TiElixir/blender-anything",
+        "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+        "language": "Python",
+        "stars": 2072,
+        "created_at": "2026-12-16T12:56:18Z"
+      },
+      {
+        "name": "erlansandi76/AI-Futa-Manhwa-Generator",
+        "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+        "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+        "language": "Python",
+        "stars": 1304,
+        "created_at": "2026-12-17T18:20:29Z"
+      },
+      {
+        "name": "arkanapatrick/AI-Waifu-Generator",
+        "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+        "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+        "language": "Python",
+        "stars": 1298,
+        "created_at": "2026-12-17T18:14:39Z"
+      },
+      {
+        "name": "xzx34/PaperDraw",
+        "url": "https://github.com/xzx34/PaperDraw",
+        "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+        "language": "Python",
+        "stars": 1135,
+        "created_at": "2026-12-16T21:50:17Z"
+      },
+      {
+        "name": "Taichu-AI/ZDTaichu5.1-4B",
+        "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+        "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+        "language": "Python",
+        "stars": 888,
+        "created_at": "2026-12-18T15:11:56Z"
+      }
+    ],
+    "TypeScript": [
+      {
+        "name": "Sudhendra/pretrain-index",
+        "url": "https://github.com/Sudhendra/pretrain-index",
+        "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+        "language": "TypeScript",
+        "stars": 1767,
+        "created_at": "2026-12-19T21:14:14Z"
+      },
+      {
+        "name": "xuliang2024/lowb",
+        "url": "https://github.com/xuliang2024/lowb",
+        "description": "AI \u8ba2\u9605\u5361\u7f51\u6bd4\u4ef7\u3001\u81ea\u52a9\u5c0f\u5e97\u884c\u60c5\u4e0e API \u4e2d\u8f6c\u7ad9\u76d1\u63a7\u96f7\u8fbe\uff08lowb.cc\uff09\uff1a\u805a\u5408 1,400+ \u5361\u7f51/\u53d1\u5361\u7ad9 39,500+ \u5546\u54c1\u62a5\u4ef7\uff0c\u5bf9\u6bd4 ChatGPT Plus/Pro\u3001Claude\u3001Gemini\u3001Grok\u3001Cursor \u6709\u8d27\u6700\u4f4e\u4ef7\u300190 \u5929\u4ef7\u683c\u5386\u53f2\u4e0e 170+ API \u4e2d\u8f6c\u7ad9\u53ef\u7528\u7387\uff0c\u5185\u7f6e AI Agent \u91c7\u8d2d CLI\u3002AI subscription & API relay price comparison tracker.",
+        "language": "TypeScript",
+        "stars": 1071,
+        "created_at": "2026-12-16T14:46:24Z"
+      },
+      {
+        "name": "wesbos/freshbos",
+        "url": "https://github.com/wesbos/freshbos",
+        "description": "Self-hosted invoicing and accounting software for Freshbooks refugees",
+        "language": "TypeScript",
+        "stars": 455,
+        "created_at": "2026-12-16T19:32:11Z"
+      },
+      {
+        "name": "3merillon/mote",
+        "url": "https://github.com/3merillon/mote",
+        "description": "Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU.",
+        "language": "TypeScript",
+        "stars": 370,
+        "created_at": "2026-12-19T16:39:24Z"
+      },
+      {
+        "name": "Souravdey777/notchling",
+        "url": "https://github.com/Souravdey777/notchling",
+        "description": "Bob \u26ab\ufe0f the Notchling: an open-source alternative to OpenAI's Skydive that lives in your Mac's notch. Watches your Claude Code sessions, uses your Mac, and types what you say.",
+        "language": "TypeScript",
+        "stars": 289,
+        "created_at": "2026-12-16T11:55:21Z"
+      },
+      {
+        "name": "zhu-j-faceonlive/diffusers.js",
+        "url": "https://github.com/zhu-j-faceonlive/diffusers.js",
+        "description": "Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides, runnable examples and a live demo. Unofficial community fork.",
+        "language": "TypeScript",
+        "stars": 282,
+        "created_at": "2026-12-20T08:08:25Z"
+      },
+      {
+        "name": "vharness/veriDSH",
+        "url": "https://github.com/vharness/veriDSH",
+        "description": "Formally Verified DeepSeek Harness",
+        "language": "TypeScript",
+        "stars": 278,
+        "created_at": "2026-12-17T07:39:41Z"
+      },
+      {
+        "name": "wy51ai/weduboard",
+        "url": "https://github.com/wy51ai/weduboard",
+        "description": "",
+        "language": "TypeScript",
+        "stars": 265,
+        "created_at": "2026-12-17T02:42:39Z"
+      },
+      {
+        "name": "yaojingang/AIChat",
+        "url": "https://github.com/yaojingang/AIChat",
+        "description": "AIChat \u2014 \u5f00\u6e90\u4f01\u4e1a\u7ea7\u591a\u7ad9\u70b9 AI Agent \u667a\u80fd\u5ba2\u670d\u3001\u8425\u9500\u7559\u8d44\u4e0e\u4eba\u673a\u534f\u540c\u7cfb\u7edf\uff08\u6d6e\u7a97\u6302\u4ef6 + \u72ec\u7acb\u5bf9\u8bdd\u9875 + Hybrid RAG + FAQ \u95e8\u6237 + CLI \u96f6\u505c\u673a\u70ed\u53d1\u5e03\uff09\uff0c\u53ef\u901a\u8fc7 www.liekan.com \u5728\u7ebf\u4f53\u9a8c",
+        "language": "TypeScript",
+        "stars": 248,
+        "created_at": "2026-12-21T00:41:51Z"
+      },
+      {
+        "name": "TeamBitChord/BitChord-PC",
+        "url": "https://github.com/TeamBitChord/BitChord-PC",
+        "description": "BitChord for PC - A modern YouTube music client with clean aesthetics inspired from Apple Music",
+        "language": "TypeScript",
+        "stars": 247,
+        "created_at": "2026-12-16T10:17:53Z"
+      }
+    ],
+    "Rust": [
+      {
+        "name": "anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "description": "",
+        "language": "Rust",
+        "stars": 32301,
+        "created_at": "2026-12-17T15:10:54Z"
+      },
+      {
+        "name": "qybaihe/skyphone",
+        "url": "https://github.com/qybaihe/skyphone",
+        "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+        "language": "Rust",
+        "stars": 967,
+        "created_at": "2026-12-20T16:38:28Z"
+      },
+      {
+        "name": "openai/jillclimb",
+        "url": "https://github.com/openai/jillclimb",
+        "description": "Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.",
+        "language": "Rust",
+        "stars": 855,
+        "created_at": "2026-12-16T23:25:31Z"
+      },
+      {
+        "name": "Piwqust/BoltTorrent",
+        "url": "https://github.com/Piwqust/BoltTorrent",
+        "description": "A fast BitTorrent client for Windows and macOS, with what qBittorrent users are used to, its Web API included. Two looks, Rust engine, native GPU window. As an extra: seeding your own torrents only through your VPN, with a kill switch.",
+        "language": "Rust",
+        "stars": 527,
+        "created_at": "2026-12-16T04:40:11Z"
+      },
+      {
+        "name": "kdrcoding/bmw-headunit-carplay",
+        "url": "https://github.com/kdrcoding/bmw-headunit-carplay",
+        "description": "NBT CarPlay: free Windows app that installs Apple CarPlay and Android Auto on BMW iDrive head units: CIC, NBT, NBT EVO (iDrive 5/6), EntryNav2, plus SSH unlock and extra apps for iDrive 7/8. Made by esysmax.com",
+        "language": "Rust",
+        "stars": 448,
+        "created_at": "2026-12-16T05:13:41Z"
+      },
+      {
+        "name": "Sujalx77/Rustyrar",
+        "url": "https://github.com/Sujalx77/Rustyrar",
+        "description": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
+        "language": "Rust",
+        "stars": 430,
+        "created_at": "2026-12-20T07:32:49Z"
+      },
+      {
+        "name": "ftooling/fcode",
+        "url": "https://github.com/ftooling/fcode",
+        "description": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
+        "language": "Rust",
+        "stars": 349,
+        "created_at": "2026-12-17T20:32:54Z"
+      },
+      {
+        "name": "taylorotwell/tables",
+        "url": "https://github.com/taylorotwell/tables",
+        "description": "A native, minimal macOS spreadsheet app, inspired by Apple Notes.",
+        "language": "Rust",
+        "stars": 307,
+        "created_at": "2026-12-22T14:21:04Z"
+      },
+      {
+        "name": "HeroesLament/newmodem",
+        "url": "https://github.com/HeroesLament/newmodem",
+        "description": "Rust 5G NR phone (UE) for the ESP32-S3, an iteration on NoModem",
+        "language": "Rust",
+        "stars": 290,
+        "created_at": "2026-12-20T21:00:27Z"
+      },
+      {
+        "name": "storytold/boxcraft",
+        "url": "https://github.com/storytold/boxcraft",
+        "description": "A Rust virtual machine manager with a Craft interface, guided OS setup and native virtualization.",
+        "language": "Rust",
+        "stars": 284,
+        "created_at": "2026-12-19T03:41:04Z"
+      }
+    ],
+    "Go": [
+      {
+        "name": "web-casa/divemakeup",
+        "url": "https://github.com/web-casa/divemakeup",
+        "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+        "language": "Go",
+        "stars": 1386,
+        "created_at": "2026-12-17T04:27:51Z"
+      },
+      {
+        "name": "Reukix/Reloc2",
+        "url": "https://github.com/Reukix/Reloc2",
+        "description": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
+        "language": "Go",
+        "stars": 255,
+        "created_at": "2026-12-22T21:23:53Z"
+      },
+      {
+        "name": "manifold-security/chicane",
+        "url": "https://github.com/manifold-security/chicane",
+        "description": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
+        "language": "Go",
+        "stars": 224,
+        "created_at": "2026-12-17T10:51:39Z"
+      },
+      {
+        "name": "WhiteBr1ck/MyPlayerGO",
+        "url": "https://github.com/WhiteBr1ck/MyPlayerGO",
+        "description": "Desktop media player & poster-wall library for Windows and macOS, built on mpv. SMB / WebDAV / NFS / SFTP / FTP / Jellyfin / Emby / Plex, Dolby Vision FEL, Blu-ray menus, HDR tone mapping. \u5f00\u7bb1\u5373\u7528\u7684\u684c\u9762\u64ad\u653e\u5668\u4e0e\u6d77\u62a5\u5899\u5a92\u4f53\u5e93\uff0c\u652f\u6301\u53cc\u5c42\u675c\u6bd4\u3001\u84dd\u5149\u539f\u76d8\u83dc\u5355\u3002",
+        "language": "Go",
+        "stars": 172,
+        "created_at": "2026-12-18T14:43:33Z"
+      },
+      {
+        "name": "ThreeDotsLabs/bento",
+        "url": "https://github.com/ThreeDotsLabs/bento",
+        "description": "An agent multiplexer and a full IDE in one window",
+        "language": "Go",
+        "stars": 126,
+        "created_at": "2026-12-17T16:37:42Z"
+      },
+      {
+        "name": "zhaoboy9692/txsp-media-relay",
+        "url": "https://github.com/zhaoboy9692/txsp-media-relay",
+        "description": "Lightweight Go HTTP media relay for txsp & ystjg (educational & protocol research only)",
+        "language": "Go",
+        "stars": 97,
+        "created_at": "2026-12-22T02:33:25Z"
+      },
+      {
+        "name": "Limbo0x01/osm",
+        "url": "https://github.com/Limbo0x01/osm",
+        "description": "The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model (local or API), flags proven from real output, learns from its wins. Pure Go, zero dependencies.",
+        "language": "Go",
+        "stars": 96,
+        "created_at": "2026-12-21T11:06:27Z"
+      },
+      {
+        "name": "Evvvvvvvan/MemoDock",
+        "url": "https://github.com/Evvvvvvvan/MemoDock",
+        "description": "\u8bb0\u5fc6\u575e\u662f\u4e00\u6b3e\u8f7b\u91cf\u7684\u672c\u5730AI\u5bf9\u8bdd\u7ba1\u7406\u5de5\u5177\u3002\u8de8\u5e73\u53f0\u641c\u7d22\u5bf9\u8bdd\u3001\u9644\u4ef6\u548c\u7b14\u8bb0\uff0c\u628a\u6574\u6bb5\u95ee\u7b54\u8fc1\u516511\u79cd\u5ba2\u6237\u7aef\uff0c\u901a\u8fc7MCP\u8ba9\u591a\u4e2aAgent\u590d\u7528\u4f60\u786e\u8ba4\u8fc7\u7684\u7ecf\u9a8c\u3002\u57fa\u4e8eGo\u548cViva\uff0c\u652f\u6301macOS\u548cWindows\u3002",
+        "language": "Go",
+        "stars": 90,
+        "created_at": "2026-12-18T11:01:19Z"
+      },
+      {
+        "name": "texauhq/texau",
+        "url": "https://github.com/texauhq/texau",
+        "description": "Open source Clay alternative. Self-hosted lead enrichment and GTM automation with tables, AI columns and waterfalls",
+        "language": "Go",
+        "stars": 80,
+        "created_at": "2026-12-21T06:34:16Z"
+      },
+      {
+        "name": "StinkyPeach/clash-moon",
+        "url": "https://github.com/StinkyPeach/clash-moon",
+        "description": "A modern Mihomo GUI based on mygo.",
+        "language": "Go",
+        "stars": 80,
+        "created_at": "2026-12-19T19:04:28Z"
+      }
+    ]
+  }
+}
