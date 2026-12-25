@@ -2,24 +2,24 @@
 
 An archive of the fastest-rising **new** GitHub repositories (created in the last 7 days, ranked by stars), collected automatically by GitHub Actions.
 
-**Last updated:** 2026-12-23 · **Days archived:** 76
+**Last updated:** 2026-12-25 · **Days archived:** 77
 
 ## Today's top new repos
 
 | # | Repo | ⭐ | Description |
 |---|---|---|---|
-| 1 | [anthropics/rattle](https://github.com/anthropics/rattle) | 32,301 |  |
-| 2 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | 23,352 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC |
-| 3 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | 10,983 | LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE ... |
-| 4 | [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | 3,518 | Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX... |
-| 5 | [21ar/open-ui](https://github.com/21ar/open-ui) | 3,481 | A curated collection of real-world UI interactions, motion patterns, and design guides for design... |
-| 6 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | 3,422 | A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies. |
-| 7 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | 2,699 | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 |
-| 8 | [emberian/swarmholler](https://github.com/emberian/swarmholler) | 2,533 | Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via Bi... |
-| 9 | [julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator) | 2,241 | Anime AI image & video generator: create anime characters, chat with them and get anime-style pic... |
-| 10 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | 2,079 | Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps |
+| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | 24,658 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC |
+| 2 | [yetone/alma](https://github.com/yetone/alma) | 4,672 | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android |
+| 3 | [21ar/open-ui](https://github.com/21ar/open-ui) | 4,550 | A curated collection of real-world UI interactions, motion patterns, and design guides for design... |
+| 4 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | 4,049 | A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies. |
+| 5 | [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | 2,895 | A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your sc... |
+| 6 | [Taichu-AI/ZDTaichu5.1-4B](https://github.com/Taichu-AI/ZDTaichu5.1-4B) | 2,532 | ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon E... |
+| 7 | [cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators) | 2,521 | Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Ch... |
+| 8 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | 2,178 | Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps |
+| 9 | [fursonek/smooth](https://github.com/fursonek/smooth) | 1,877 | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
+| 10 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) | 1,808 | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab ... |
 
-More languages: [`data/2026/12/2026-12-23.md`](data/2026/12/2026-12-23.md)
+More languages: [`data/2026/12/2026-12-25.md`](data/2026/12/2026-12-25.md)
 
 ## How it works
 
