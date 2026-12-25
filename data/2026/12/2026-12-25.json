@@ -1,0 +1,416 @@
+{
+  "date": "2026-12-25",
+  "window_start": "2026-12-18",
+  "categories": {
+    "All languages": [
+      {
+        "name": "the-shop/mitnc",
+        "url": "https://github.com/the-shop/mitnc",
+        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+        "language": null,
+        "stars": 24658,
+        "created_at": "2026-12-19T13:24:49Z"
+      },
+      {
+        "name": "yetone/alma",
+        "url": "https://github.com/yetone/alma",
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "language": "Go",
+        "stars": 4672,
+        "created_at": "2026-12-24T12:09:19Z"
+      },
+      {
+        "name": "21ar/open-ui",
+        "url": "https://github.com/21ar/open-ui",
+        "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+        "language": "Python",
+        "stars": 4550,
+        "created_at": "2026-12-21T06:15:06Z"
+      },
+      {
+        "name": "Bndrwe/bob",
+        "url": "https://github.com/Bndrwe/bob",
+        "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
+        "language": "Python",
+        "stars": 4049,
+        "created_at": "2026-12-18T20:56:48Z"
+      },
+      {
+        "name": "PycKamil/skyfall",
+        "url": "https://github.com/PycKamil/skyfall",
+        "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+        "language": "Swift",
+        "stars": 2895,
+        "created_at": "2026-12-19T22:45:06Z"
+      },
+      {
+        "name": "Taichu-AI/ZDTaichu5.1-4B",
+        "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+        "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+        "language": "Python",
+        "stars": 2532,
+        "created_at": "2026-12-18T15:11:56Z"
+      },
+      {
+        "name": "cvhris144/uncensored-ai-photo-video-generators",
+        "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+        "description": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+        "language": null,
+        "stars": 2521,
+        "created_at": "2026-12-24T08:25:57Z"
+      },
+      {
+        "name": "khanhduytran0/3uFPSync",
+        "url": "https://github.com/khanhduytran0/3uFPSync",
+        "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+        "language": "Python",
+        "stars": 2178,
+        "created_at": "2026-12-19T10:07:18Z"
+      },
+      {
+        "name": "fursonek/smooth",
+        "url": "https://github.com/fursonek/smooth",
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "language": "Rust",
+        "stars": 1877,
+        "created_at": "2026-12-24T22:29:12Z"
+      },
+      {
+        "name": "Sudhendra/pretrain-index",
+        "url": "https://github.com/Sudhendra/pretrain-index",
+        "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+        "language": "TypeScript",
+        "stars": 1808,
+        "created_at": "2026-12-19T21:14:14Z"
+      }
+    ],
+    "Python": [
+      {
+        "name": "21ar/open-ui",
+        "url": "https://github.com/21ar/open-ui",
+        "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+        "language": "Python",
+        "stars": 4550,
+        "created_at": "2026-12-21T06:15:06Z"
+      },
+      {
+        "name": "Bndrwe/bob",
+        "url": "https://github.com/Bndrwe/bob",
+        "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
+        "language": "Python",
+        "stars": 4049,
+        "created_at": "2026-12-18T20:56:48Z"
+      },
+      {
+        "name": "Taichu-AI/ZDTaichu5.1-4B",
+        "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+        "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+        "language": "Python",
+        "stars": 2532,
+        "created_at": "2026-12-18T15:11:56Z"
+      },
+      {
+        "name": "khanhduytran0/3uFPSync",
+        "url": "https://github.com/khanhduytran0/3uFPSync",
+        "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+        "language": "Python",
+        "stars": 2178,
+        "created_at": "2026-12-19T10:07:18Z"
+      },
+      {
+        "name": "vunokfertoas/codex-jailbreak",
+        "url": "https://github.com/vunokfertoas/codex-jailbreak",
+        "description": "Codex \u7834\u7532\uff08codex jailbreak\uff09\uff1acodex \u7834\u7532\u63d0\u793a\u8bcd / \u7834\u7532\u6307\u4ee4 / \u7834\u7532 skill\uff0c\u517c\u5bb9 codex \u7834\u7532 github\u3001codex \u7834\u9650\u7834\u7532\u3001codex \u63a5\u5165 deepseek \u7834\u7532\u3001gpt \u7834\u7532\u3001codex jailbreak prompt / guide\u3002",
+        "language": "Python",
+        "stars": 1576,
+        "created_at": "2026-12-21T22:18:06Z"
+      },
+      {
+        "name": "adaptyteam/paywall-expert",
+        "url": "https://github.com/adaptyteam/paywall-expert",
+        "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+        "language": "Python",
+        "stars": 1194,
+        "created_at": "2026-12-24T01:17:11Z"
+      },
+      {
+        "name": "khang99kl/ai-pentest",
+        "url": "https://github.com/khang99kl/ai-pentest",
+        "description": "AI\u6e17\u900f \u662f\u9762\u5411\u6388\u6743\u8d44\u4ea7\u7684 Web \u5b89\u5168\u8bc4\u4f30\u5de5\u5177\u5305\uff08ShopSec Editable Edition\uff09\uff1a\u88ab\u52a8\u68c0\u67e5\u3001SPA/JS AST \u7aef\u70b9\u679a\u4e3e\u3001\u53c2\u6570 fuzzing\u3001OpenAPI \u6d4b\u8bd5\u3001\u9a8c\u8bc1\u91cd\u653e\uff0c\u5e76\u5bfc\u51fa HTML/JSON/DOCX/SARIF/PDF \u62a5\u544a\u3002",
+        "language": "Python",
+        "stars": 1177,
+        "created_at": "2026-12-22T00:14:01Z"
+      },
+      {
+        "name": "thom-heinrich/piratecontextprotocol",
+        "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+        "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
+        "language": "Python",
+        "stars": 887,
+        "created_at": "2026-12-20T12:23:43Z"
+      },
+      {
+        "name": "Symbolia-Assurance/hybrid-cls-v2",
+        "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+        "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+        "language": "Python",
+        "stars": 872,
+        "created_at": "2026-12-25T01:54:16Z"
+      },
+      {
+        "name": "binkljinokef/dsh-purge",
+        "url": "https://github.com/binkljinokef/dsh-purge",
+        "description": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules \u2014 refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a",
+        "language": "Python",
+        "stars": 819,
+        "created_at": "2026-12-21T22:17:21Z"
+      }
+    ],
+    "TypeScript": [
+      {
+        "name": "Sudhendra/pretrain-index",
+        "url": "https://github.com/Sudhendra/pretrain-index",
+        "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+        "language": "TypeScript",
+        "stars": 1808,
+        "created_at": "2026-12-19T21:14:14Z"
+      },
+      {
+        "name": "ichioda/captain",
+        "url": "https://github.com/ichioda/captain",
+        "description": "Full feature multi-service captcha solver",
+        "language": "TypeScript",
+        "stars": 559,
+        "created_at": "2026-12-19T18:49:05Z"
+      },
+      {
+        "name": "3merillon/mote",
+        "url": "https://github.com/3merillon/mote",
+        "description": "Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU.",
+        "language": "TypeScript",
+        "stars": 399,
+        "created_at": "2026-12-19T16:39:24Z"
+      },
+      {
+        "name": "nyosegawa/muse-talk",
+        "url": "https://github.com/nyosegawa/muse-talk",
+        "description": "Muse \u306b\u983c\u3080\u3060\u3051\u3067\u3001\u81ea\u5206\u306e\u30ad\u30e3\u30e9\u30af\u30bf\u30fc\u3068\u58f0\u3067\u8a71\u305b\u308b\u30b9\u30da\u30fc\u30b9\u304c\u3067\u304d\u307e\u3059 / Ask Muse, and get a space to talk with a character of your own (English, \u65e5\u672c\u8a9e, \u7b80\u4f53\u4e2d\u6587, \ud55c\uad6d\uc5b4, Espa\u00f1ol)",
+        "language": "TypeScript",
+        "stars": 361,
+        "created_at": "2026-12-22T10:28:22Z"
+      },
+      {
+        "name": "ComposioHQ/botstack",
+        "url": "https://github.com/ComposioHQ/botstack",
+        "description": "Deploy your own always-on AI bots to Vercel with one command.",
+        "language": "TypeScript",
+        "stars": 296,
+        "created_at": "2026-12-22T04:05:15Z"
+      },
+      {
+        "name": "yaojingang/AIChat",
+        "url": "https://github.com/yaojingang/AIChat",
+        "description": "AIChat \u2014 \u5f00\u6e90\u4f01\u4e1a\u7ea7\u591a\u7ad9\u70b9 AI Agent \u667a\u80fd\u5ba2\u670d\u3001\u8425\u9500\u7559\u8d44\u4e0e\u4eba\u673a\u534f\u540c\u7cfb\u7edf\uff08\u6d6e\u7a97\u6302\u4ef6 + \u72ec\u7acb\u5bf9\u8bdd\u9875 + Hybrid RAG + FAQ \u95e8\u6237 + CLI \u96f6\u505c\u673a\u70ed\u53d1\u5e03\uff09\uff0c\u53ef\u901a\u8fc7 www.liekan.com \u5728\u7ebf\u4f53\u9a8c",
+        "language": "TypeScript",
+        "stars": 255,
+        "created_at": "2026-12-21T00:41:51Z"
+      },
+      {
+        "name": "erkamyaman/blood-native",
+        "url": "https://github.com/erkamyaman/blood-native",
+        "description": "Write iOS and Android apps in Blood. Real native views, run with Expo.",
+        "language": "TypeScript",
+        "stars": 254,
+        "created_at": "2026-12-24T00:31:03Z"
+      },
+      {
+        "name": "Zicore/swash",
+        "url": "https://github.com/Zicore/swash",
+        "description": "Swash: a real-time ocean, surf and sand simulation in the browser (three.js, WebGPU)",
+        "language": "TypeScript",
+        "stars": 229,
+        "created_at": "2026-12-18T11:11:29Z"
+      },
+      {
+        "name": "atharvamhaske/viral-hook-launch",
+        "url": "https://github.com/atharvamhaske/viral-hook-launch",
+        "description": "Agent skill: one website link in, a 7 second viral-style launch video out. Reads your logo, colour, fonts and screenshots, renders with Remotion.",
+        "language": "TypeScript",
+        "stars": 194,
+        "created_at": "2026-12-23T12:31:26Z"
+      },
+      {
+        "name": "zernio-dev/madison",
+        "url": "https://github.com/zernio-dev/madison",
+        "description": "Madison is an open source AI agent for your Google and Meta ads",
+        "language": "TypeScript",
+        "stars": 183,
+        "created_at": "2026-12-23T09:17:20Z"
+      }
+    ],
+    "Rust": [
+      {
+        "name": "fursonek/smooth",
+        "url": "https://github.com/fursonek/smooth",
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "language": "Rust",
+        "stars": 1877,
+        "created_at": "2026-12-24T22:29:12Z"
+      },
+      {
+        "name": "qybaihe/skyphone",
+        "url": "https://github.com/qybaihe/skyphone",
+        "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+        "language": "Rust",
+        "stars": 1153,
+        "created_at": "2026-12-20T16:38:28Z"
+      },
+      {
+        "name": "Sujalx77/Rustyrar",
+        "url": "https://github.com/Sujalx77/Rustyrar",
+        "description": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
+        "language": "Rust",
+        "stars": 901,
+        "created_at": "2026-12-20T07:32:49Z"
+      },
+      {
+        "name": "erfanzar/inferrax",
+        "url": "https://github.com/erfanzar/inferrax",
+        "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon \u2014 runs 95B MoE models in ~23 GiB RAM",
+        "language": "Rust",
+        "stars": 788,
+        "created_at": "2026-12-22T23:17:36Z"
+      },
+      {
+        "name": "ehmo/imsg",
+        "url": "https://github.com/ehmo/imsg",
+        "description": "Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook (ADI, NAC, GSA, MME, IDS, BAA, APNs, PQ3/Tetra, MMCS, CloudKit PCS, Key Transparency)",
+        "language": "Rust",
+        "stars": 492,
+        "created_at": "2026-12-20T06:51:36Z"
+      },
+      {
+        "name": "storytold/boxcraft",
+        "url": "https://github.com/storytold/boxcraft",
+        "description": "A Rust virtual machine manager with a Craft interface, guided OS setup and native virtualization.",
+        "language": "Rust",
+        "stars": 489,
+        "created_at": "2026-12-19T03:41:04Z"
+      },
+      {
+        "name": "HeroesLament/newmodem",
+        "url": "https://github.com/HeroesLament/newmodem",
+        "description": "Rust 5G NR phone (UE) for the ESP32-S3, an iteration on NoModem",
+        "language": "Rust",
+        "stars": 411,
+        "created_at": "2026-12-20T21:00:27Z"
+      },
+      {
+        "name": "perfree/deskglaze",
+        "url": "https://github.com/perfree/deskglaze",
+        "description": "",
+        "language": "Rust",
+        "stars": 402,
+        "created_at": "2026-12-24T02:22:39Z"
+      },
+      {
+        "name": "danielwh2/dormer",
+        "url": "https://github.com/danielwh2/dormer",
+        "description": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
+        "language": "Rust",
+        "stars": 388,
+        "created_at": "2026-12-23T23:44:10Z"
+      },
+      {
+        "name": "taylorotwell/tables",
+        "url": "https://github.com/taylorotwell/tables",
+        "description": "A native, minimal macOS spreadsheet app, inspired by Apple Notes.",
+        "language": "Rust",
+        "stars": 380,
+        "created_at": "2026-12-22T14:21:04Z"
+      }
+    ],
+    "Go": [
+      {
+        "name": "yetone/alma",
+        "url": "https://github.com/yetone/alma",
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "language": "Go",
+        "stars": 4672,
+        "created_at": "2026-12-24T12:09:19Z"
+      },
+      {
+        "name": "imetn/homelab-os",
+        "url": "https://github.com/imetn/homelab-os",
+        "description": "OpenWrt \u5bb6\u7528\u7f51\u5173\u63a7\u5236\u53f0 / A self-hosted console for OpenWrt home gateways",
+        "language": "Go",
+        "stars": 685,
+        "created_at": "2026-12-23T07:48:23Z"
+      },
+      {
+        "name": "Reukix/Reloc2",
+        "url": "https://github.com/Reukix/Reloc2",
+        "description": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
+        "language": "Go",
+        "stars": 642,
+        "created_at": "2026-12-22T21:23:53Z"
+      },
+      {
+        "name": "taisuii/cve-2026-114015-capture",
+        "url": "https://github.com/taisuii/cve-2026-114015-capture",
+        "description": "GUI tool for reproducing CVE-2026-114015 HTTPS MITM capture \u2014 Go, embedded web UI, malformed-leaf proxy, pcap/keylog export, self-test, affected Apple versions",
+        "language": "Go",
+        "stars": 369,
+        "created_at": "2026-12-23T14:12:31Z"
+      },
+      {
+        "name": "WhiteBr1ck/MyPlayerGO",
+        "url": "https://github.com/WhiteBr1ck/MyPlayerGO",
+        "description": "Desktop media player & poster-wall library for Windows and macOS, built on mpv. SMB / WebDAV / NFS / SFTP / FTP / Jellyfin / Emby / Plex, Dolby Vision FEL, Blu-ray menus, HDR tone mapping. \u5f00\u7bb1\u5373\u7528\u7684\u684c\u9762\u64ad\u653e\u5668\u4e0e\u6d77\u62a5\u5899\u5a92\u4f53\u5e93\uff0c\u652f\u6301\u53cc\u5c42\u675c\u6bd4\u3001\u84dd\u5149\u539f\u76d8\u83dc\u5355\u3002",
+        "language": "Go",
+        "stars": 295,
+        "created_at": "2026-12-18T14:43:33Z"
+      },
+      {
+        "name": "boracomet/gocker",
+        "url": "https://github.com/boracomet/gocker",
+        "description": "Put your apps online from a web panel anyone can understand. One small Go binary for Linux, macOS, Windows and FreeBSD.",
+        "language": "Go",
+        "stars": 228,
+        "created_at": "2026-12-22T18:00:55Z"
+      },
+      {
+        "name": "Limbo0x01/osm",
+        "url": "https://github.com/Limbo0x01/osm",
+        "description": "AI bug bounty agent for your terminal (bugbounty, pentesting, CTF). Does recon, hunts for bugs and proves IDOR, XSS and SSRF with real evidence. Sandboxed, stays in scope, any model: Claude, GPT, Gemini or local. Claude Code can guide it over MCP.",
+        "language": "Go",
+        "stars": 117,
+        "created_at": "2026-12-21T11:06:27Z"
+      },
+      {
+        "name": "ombrine/ombrine",
+        "url": "https://github.com/ombrine/ombrine",
+        "description": "The Ombrine web browser",
+        "language": "Go",
+        "stars": 115,
+        "created_at": "2026-12-24T12:31:34Z"
+      },
+      {
+        "name": "acheong08/CVE-2026-114015",
+        "url": "https://github.com/acheong08/CVE-2026-114015",
+        "description": "IOS MITM exploit. Bypass certificate verification",
+        "language": "Go",
+        "stars": 109,
+        "created_at": "2026-12-22T07:56:43Z"
+      },
+      {
+        "name": "Evvvvvvvan/MemoDock",
+        "url": "https://github.com/Evvvvvvvan/MemoDock",
+        "description": "\u8bb0\u5fc6\u575e\u662f\u4e00\u6b3e\u8f7b\u91cf\u7684\u672c\u5730AI\u5bf9\u8bdd\u7ba1\u7406\u5de5\u5177\u3002\u8de8\u5e73\u53f0\u641c\u7d22\u5bf9\u8bdd\u3001\u9644\u4ef6\u548c\u7b14\u8bb0\uff0c\u628a\u6574\u6bb5\u95ee\u7b54\u8fc1\u516511\u79cd\u5ba2\u6237\u7aef\uff0c\u901a\u8fc7MCP\u8ba9\u591a\u4e2aAgent\u590d\u7528\u4f60\u786e\u8ba4\u8fc7\u7684\u7ecf\u9a8c\u3002\u57fa\u4e8eGo\u548cViva\uff0c\u652f\u6301macOS\u548cWindows\u3002",
+        "language": "Go",
+        "stars": 104,
+        "created_at": "2026-12-18T11:01:19Z"
+      }
+    ]
+  }
+}
