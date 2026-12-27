@@ -2,24 +2,24 @@
 
 An archive of the fastest-rising **new** GitHub repositories (created in the last 7 days, ranked by stars), collected automatically by GitHub Actions.
 
-**Last updated:** 2026-12-25 · **Days archived:** 77
+**Last updated:** 2026-12-27 · **Days archived:** 78
 
 ## Today's top new repos
 
 | # | Repo | ⭐ | Description |
 |---|---|---|---|
-| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | 24,658 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC |
-| 2 | [yetone/alma](https://github.com/yetone/alma) | 4,672 | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android |
-| 3 | [21ar/open-ui](https://github.com/21ar/open-ui) | 4,550 | A curated collection of real-world UI interactions, motion patterns, and design guides for design... |
-| 4 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | 4,049 | A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies. |
-| 5 | [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | 2,895 | A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your sc... |
-| 6 | [Taichu-AI/ZDTaichu5.1-4B](https://github.com/Taichu-AI/ZDTaichu5.1-4B) | 2,532 | ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon E... |
-| 7 | [cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators) | 2,521 | Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Ch... |
-| 8 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | 2,178 | Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps |
-| 9 | [fursonek/smooth](https://github.com/fursonek/smooth) | 1,877 | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
-| 10 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) | 1,808 | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab ... |
+| 1 | [fursonek/smooth](https://github.com/fursonek/smooth) | 8,317 | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
+| 2 | [yetone/alma](https://github.com/yetone/alma) | 6,770 | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android |
+| 3 | [21ar/open-ui](https://github.com/21ar/open-ui) | 5,373 | A curated collection of real-world UI interactions, motion patterns, and design guides for design... |
+| 4 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 4,233 | A code-first film studio written in Blood |
+| 5 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | 3,076 | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppet... |
+| 6 | [arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter) | 2,827 | Compare AI image and video generators by quality, consistency and cost per result. Explore the to... |
+| 7 | [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | 2,464 | 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator pla... |
+| 8 | [jualatikah/rob](https://github.com/jualatikah/rob) | 2,263 |  |
+| 9 | [superdesk-one/superdesk](https://github.com/superdesk-one/superdesk) | 1,866 | AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI ... |
+| 10 | [ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop) | 1,639 | Lossless Scaling is a versatile application for resizing images and videos without quality loss, ... |
 
-More languages: [`data/2026/12/2026-12-25.md`](data/2026/12/2026-12-25.md)
+More languages: [`data/2026/12/2026-12-27.md`](data/2026/12/2026-12-27.md)
 
 ## How it works
 
