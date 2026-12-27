@@ -1,0 +1,416 @@
+{
+  "date": "2026-12-27",
+  "window_start": "2026-12-20",
+  "categories": {
+    "All languages": [
+      {
+        "name": "fursonek/smooth",
+        "url": "https://github.com/fursonek/smooth",
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "language": "Rust",
+        "stars": 8317,
+        "created_at": "2026-12-24T22:29:12Z"
+      },
+      {
+        "name": "yetone/alma",
+        "url": "https://github.com/yetone/alma",
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "language": "Go",
+        "stars": 6770,
+        "created_at": "2026-12-24T12:09:19Z"
+      },
+      {
+        "name": "21ar/open-ui",
+        "url": "https://github.com/21ar/open-ui",
+        "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+        "language": "Python",
+        "stars": 5373,
+        "created_at": "2026-12-21T06:15:06Z"
+      },
+      {
+        "name": "anomalyco/bloodshot",
+        "url": "https://github.com/anomalyco/bloodshot",
+        "description": "A code-first film studio written in Blood",
+        "language": "C",
+        "stars": 4233,
+        "created_at": "2026-12-25T22:13:37Z"
+      },
+      {
+        "name": "context-dot-dev/blood-browser",
+        "url": "https://github.com/context-dot-dev/blood-browser",
+        "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+        "language": "JavaScript",
+        "stars": 3076,
+        "created_at": "2026-12-25T22:36:33Z"
+      },
+      {
+        "name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+        "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+        "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+        "language": null,
+        "stars": 2827,
+        "created_at": "2026-12-24T08:52:02Z"
+      },
+      {
+        "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+        "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+        "description": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+        "language": null,
+        "stars": 2464,
+        "created_at": "2026-12-26T18:25:56Z"
+      },
+      {
+        "name": "jualatikah/rob",
+        "url": "https://github.com/jualatikah/rob",
+        "description": "",
+        "language": "CSS",
+        "stars": 2263,
+        "created_at": "2026-12-23T14:07:35Z"
+      },
+      {
+        "name": "superdesk-one/superdesk",
+        "url": "https://github.com/superdesk-one/superdesk",
+        "description": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
+        "language": null,
+        "stars": 1866,
+        "created_at": "2026-12-20T10:29:22Z"
+      },
+      {
+        "name": "ThornMinister31/Lossless-Scaling-Desktop",
+        "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
+        "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+        "language": "HTML",
+        "stars": 1639,
+        "created_at": "2026-12-26T08:38:17Z"
+      }
+    ],
+    "Python": [
+      {
+        "name": "21ar/open-ui",
+        "url": "https://github.com/21ar/open-ui",
+        "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+        "language": "Python",
+        "stars": 5373,
+        "created_at": "2026-12-21T06:15:06Z"
+      },
+      {
+        "name": "vunokfertoas/codex-jailbreak",
+        "url": "https://github.com/vunokfertoas/codex-jailbreak",
+        "description": "Codex \u7834\u7532\uff08codex jailbreak\uff09\uff1acodex \u7834\u7532\u63d0\u793a\u8bcd / \u7834\u7532\u6307\u4ee4 / \u7834\u7532 skill\uff0c\u517c\u5bb9 codex \u7834\u7532 github\u3001codex \u7834\u9650\u7834\u7532\u3001codex \u63a5\u5165 deepseek \u7834\u7532\u3001gpt \u7834\u7532\u3001codex jailbreak prompt / guide\u3002",
+        "language": "Python",
+        "stars": 1616,
+        "created_at": "2026-12-21T22:18:06Z"
+      },
+      {
+        "name": "pingdotgg/t3os",
+        "url": "https://github.com/pingdotgg/t3os",
+        "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+        "language": "Python",
+        "stars": 1588,
+        "created_at": "2026-12-21T09:14:37Z"
+      },
+      {
+        "name": "adaptyteam/paywall-expert",
+        "url": "https://github.com/adaptyteam/paywall-expert",
+        "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+        "language": "Python",
+        "stars": 1237,
+        "created_at": "2026-12-24T01:17:11Z"
+      },
+      {
+        "name": "cihataykas/talktofit-3d-exercises",
+        "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+        "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+        "language": "Python",
+        "stars": 1231,
+        "created_at": "2026-12-23T12:08:43Z"
+      },
+      {
+        "name": "khang99kl/ai-pentest",
+        "url": "https://github.com/khang99kl/ai-pentest",
+        "description": "AI\u6e17\u900f \u662f\u9762\u5411\u6388\u6743\u8d44\u4ea7\u7684 Web \u5b89\u5168\u8bc4\u4f30\u5de5\u5177\u5305\uff08ShopSec Editable Edition\uff09\uff1a\u88ab\u52a8\u68c0\u67e5\u3001SPA/JS AST \u7aef\u70b9\u679a\u4e3e\u3001\u53c2\u6570 fuzzing\u3001OpenAPI \u6d4b\u8bd5\u3001\u9a8c\u8bc1\u91cd\u653e\uff0c\u5e76\u5bfc\u51fa HTML/JSON/DOCX/SARIF/PDF \u62a5\u544a\u3002",
+        "language": "Python",
+        "stars": 1196,
+        "created_at": "2026-12-22T00:14:01Z"
+      },
+      {
+        "name": "thom-heinrich/piratecontextprotocol",
+        "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+        "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
+        "language": "Python",
+        "stars": 1161,
+        "created_at": "2026-12-20T12:23:43Z"
+      },
+      {
+        "name": "Symbolia-Assurance/hybrid-cls-v2",
+        "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+        "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+        "language": "Python",
+        "stars": 1069,
+        "created_at": "2026-12-25T01:54:16Z"
+      },
+      {
+        "name": "binkljinokef/dsh-purge",
+        "url": "https://github.com/binkljinokef/dsh-purge",
+        "description": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules \u2014 refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a",
+        "language": "Python",
+        "stars": 819,
+        "created_at": "2026-12-21T22:17:21Z"
+      },
+      {
+        "name": "context-dot-dev/slopsans",
+        "url": "https://github.com/context-dot-dev/slopsans",
+        "description": "An OpenType font that underlines AI clich\u00e9s as you type. Try it locally in your browser.",
+        "language": "Python",
+        "stars": 711,
+        "created_at": "2026-12-22T22:20:32Z"
+      }
+    ],
+    "TypeScript": [
+      {
+        "name": "andrewtdiz/anime-pilot",
+        "url": "https://github.com/andrewtdiz/anime-pilot",
+        "description": "An anime character built from code in Clay Engine",
+        "language": "TypeScript",
+        "stars": 569,
+        "created_at": "2026-12-26T03:51:49Z"
+      },
+      {
+        "name": "samyin999/busy-clawd",
+        "url": "https://github.com/samyin999/busy-clawd",
+        "description": "A small Clawd on the Claude desktop app's message box who acts out what Claude is doing",
+        "language": "TypeScript",
+        "stars": 517,
+        "created_at": "2026-12-25T17:10:03Z"
+      },
+      {
+        "name": "nyosegawa/muse-talk",
+        "url": "https://github.com/nyosegawa/muse-talk",
+        "description": "Muse \u306b\u983c\u3080\u3060\u3051\u3067\u3001\u81ea\u5206\u306e\u30ad\u30e3\u30e9\u30af\u30bf\u30fc\u3068\u58f0\u3067\u8a71\u305b\u308b\u30b9\u30da\u30fc\u30b9\u304c\u3067\u304d\u307e\u3059 / Ask Muse, and get a space to talk with a character of your own (English, \u65e5\u672c\u8a9e, \u7b80\u4f53\u4e2d\u6587, \ud55c\uad6d\uc5b4, Espa\u00f1ol)",
+        "language": "TypeScript",
+        "stars": 433,
+        "created_at": "2026-12-22T10:28:22Z"
+      },
+      {
+        "name": "erkamyaman/blood-native",
+        "url": "https://github.com/erkamyaman/blood-native",
+        "description": "Build native iOS and Android apps in Blood with Expo. Up to 13\u00d7 faster than React Native.",
+        "language": "TypeScript",
+        "stars": 404,
+        "created_at": "2026-12-24T00:31:03Z"
+      },
+      {
+        "name": "realMatthewhsu/folkbench-mcp",
+        "url": "https://github.com/realMatthewhsu/folkbench-mcp",
+        "description": "Folkbench MCP \u670d\u52a1\u5668\uff08MCP Server\uff09\uff5c\u5728 Claude Code\u3001Codex\u3001Cursor \u548c VS Code \u4e2d\u67e5 AI API \u4e2d\u8f6c\u7ad9\u63a8\u8350\u4e0e\u6d4b\u8bc4\u3002GPT\u3001Claude\u3001Gemini \u4e2d\u8f6c\u7ad9\u54ea\u4e2a\u597d\uff1f\u7528\u4e2d\u8f6c\u6d4b\u8bc4\u5de5\u5177\u6309\u6a21\u578b\u67e5\u4e2d\u8f6c\u7ad9\u6392\u540d\u3001\u53ef\u7528\u7387\u3001\u9996\u5b57\u5ef6\u8fdf\u548c\u964d\u667a\u68c0\u6d4b\u8bb0\u5f55\u3002\u60f3\u627e\u4fbf\u5b9c\u4e2d\u8f6c\u7ad9\uff1f\u6309 Token \u7528\u91cf\u505a\u4e2d\u8f6c\u7ad9\u4ef7\u683c\u5bf9\u6bd4\uff0c\u67e5\u770b API \u4ef7\u683c\u548c\u9884\u4f30\u8d39\u7528\u3002\u652f\u6301\u4e2d\u8f6c\u7ad9\u6bd4\u4ef7\u3001\u7a33\u5b9a\u6027\u6392\u884c\u699c\u548c\u6210\u672c\u6392\u884c\u699c\u3002",
+        "language": "TypeScript",
+        "stars": 398,
+        "created_at": "2026-12-22T10:16:06Z"
+      },
+      {
+        "name": "atharvamhaske/viral-hook-launch",
+        "url": "https://github.com/atharvamhaske/viral-hook-launch",
+        "description": "Agent skill: one website link in, a 7-second launch video out. Reads your logo, colour, fonts and screenshots. See films made with it at viralhooklaunch.lol",
+        "language": "TypeScript",
+        "stars": 334,
+        "created_at": "2026-12-23T12:31:26Z"
+      },
+      {
+        "name": "ComposioHQ/botstack",
+        "url": "https://github.com/ComposioHQ/botstack",
+        "description": "Deploy your own always-on AI bots to Vercel with one command.",
+        "language": "TypeScript",
+        "stars": 324,
+        "created_at": "2026-12-22T04:05:15Z"
+      },
+      {
+        "name": "madewithcue/cuedesign",
+        "url": "https://github.com/madewithcue/cuedesign",
+        "description": "75+ free React components, for everyone who can't afford premium but deserves quality. 400+ pro ones  on cue",
+        "language": "TypeScript",
+        "stars": 300,
+        "created_at": "2026-12-25T17:15:47Z"
+      },
+      {
+        "name": "yaojingang/AIChat",
+        "url": "https://github.com/yaojingang/AIChat",
+        "description": "AIChat \u2014 \u5f00\u6e90\u4f01\u4e1a\u7ea7\u591a\u7ad9\u70b9 AI Agent \u667a\u80fd\u5ba2\u670d\u3001\u8425\u9500\u7559\u8d44\u4e0e\u4eba\u673a\u534f\u540c\u7cfb\u7edf\uff08\u6d6e\u7a97\u6302\u4ef6 + \u72ec\u7acb\u5bf9\u8bdd\u9875 + Hybrid RAG + FAQ \u95e8\u6237 + CLI \u96f6\u505c\u673a\u70ed\u53d1\u5e03\uff09\uff0c\u53ef\u901a\u8fc7 www.liekan.com \u5728\u7ebf\u4f53\u9a8c",
+        "language": "TypeScript",
+        "stars": 257,
+        "created_at": "2026-12-21T00:41:51Z"
+      },
+      {
+        "name": "fastestdevalive/qotion",
+        "url": "https://github.com/fastestdevalive/qotion",
+        "description": "Self-hosted, open-source Notion alternative with databases, live co-editing and a built-in MCP server for AI agents",
+        "language": "TypeScript",
+        "stars": 207,
+        "created_at": "2026-12-23T18:37:00Z"
+      }
+    ],
+    "Rust": [
+      {
+        "name": "fursonek/smooth",
+        "url": "https://github.com/fursonek/smooth",
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "language": "Rust",
+        "stars": 8317,
+        "created_at": "2026-12-24T22:29:12Z"
+      },
+      {
+        "name": "qybaihe/skyphone",
+        "url": "https://github.com/qybaihe/skyphone",
+        "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+        "language": "Rust",
+        "stars": 1274,
+        "created_at": "2026-12-20T16:38:28Z"
+      },
+      {
+        "name": "Sujalx77/Rustyrar",
+        "url": "https://github.com/Sujalx77/Rustyrar",
+        "description": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
+        "language": "Rust",
+        "stars": 1051,
+        "created_at": "2026-12-20T07:32:49Z"
+      },
+      {
+        "name": "erfanzar/inferrax",
+        "url": "https://github.com/erfanzar/inferrax",
+        "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon \u2014 runs 95B MoE models in ~23 GiB RAM",
+        "language": "Rust",
+        "stars": 934,
+        "created_at": "2026-12-22T23:17:36Z"
+      },
+      {
+        "name": "perfree/deskglaze",
+        "url": "https://github.com/perfree/deskglaze",
+        "description": "",
+        "language": "Rust",
+        "stars": 624,
+        "created_at": "2026-12-24T02:22:39Z"
+      },
+      {
+        "name": "HeroesLament/newmodem",
+        "url": "https://github.com/HeroesLament/newmodem",
+        "description": "Rust 5G NR phone (UE) for the ESP32-S3, an iteration on NoModem",
+        "language": "Rust",
+        "stars": 544,
+        "created_at": "2026-12-20T21:00:27Z"
+      },
+      {
+        "name": "ehmo/imsg",
+        "url": "https://github.com/ehmo/imsg",
+        "description": "Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook (ADI, NAC, GSA, MME, IDS, BAA, APNs, PQ3/Tetra, MMCS, CloudKit PCS, Key Transparency)",
+        "language": "Rust",
+        "stars": 543,
+        "created_at": "2026-12-20T06:51:36Z"
+      },
+      {
+        "name": "ZackO2o/WenFeng",
+        "url": "https://github.com/ZackO2o/WenFeng",
+        "description": "WenFeng v1.18.8: Zero-dep Rust + Blackwell sm_121a 4x GB10 DeepSeek-V4.1-Flash-1214 direct HF Safetensors engine \u2014 100% lossless (\u0394NLL=0.000000), 17.0K prefill (17.6K peak, 1M 66.9s), C=32 396.3/392.4, 0-leak DSML/XML/</think>, 285/285 0-spill SASS, 236/236 tests.",
+        "language": "Rust",
+        "stars": 470,
+        "created_at": "2026-12-22T04:00:16Z"
+      },
+      {
+        "name": "danielwh2/dormer",
+        "url": "https://github.com/danielwh2/dormer",
+        "description": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
+        "language": "Rust",
+        "stars": 464,
+        "created_at": "2026-12-23T23:44:10Z"
+      },
+      {
+        "name": "jia-jeffrey-1997/relab-vsr-s24",
+        "url": "https://github.com/jia-jeffrey-1997/relab-vsr-s24",
+        "description": "For video editors working with vertical footage, Relab VSR S24 is the Windows tool that upscales and restores low-resolution video to sharper output.",
+        "language": "Rust",
+        "stars": 445,
+        "created_at": "2026-12-22T23:45:28Z"
+      }
+    ],
+    "Go": [
+      {
+        "name": "yetone/alma",
+        "url": "https://github.com/yetone/alma",
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "language": "Go",
+        "stars": 6770,
+        "created_at": "2026-12-24T12:09:19Z"
+      },
+      {
+        "name": "imetn/homelab-os",
+        "url": "https://github.com/imetn/homelab-os",
+        "description": "OpenWrt \u5bb6\u7528\u7f51\u5173\u63a7\u5236\u53f0 / A self-hosted console for OpenWrt home gateways",
+        "language": "Go",
+        "stars": 984,
+        "created_at": "2026-12-23T07:48:23Z"
+      },
+      {
+        "name": "Reukix/Reloc2",
+        "url": "https://github.com/Reukix/Reloc2",
+        "description": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
+        "language": "Go",
+        "stars": 683,
+        "created_at": "2026-12-22T21:23:53Z"
+      },
+      {
+        "name": "taisuii/cve-2026-114015-capture",
+        "url": "https://github.com/taisuii/cve-2026-114015-capture",
+        "description": "GUI tool for reproducing CVE-2026-114015 HTTPS MITM capture \u2014 Go, embedded web UI, malformed-leaf proxy, pcap/keylog export, self-test, affected Apple versions",
+        "language": "Go",
+        "stars": 387,
+        "created_at": "2026-12-23T14:12:31Z"
+      },
+      {
+        "name": "boracomet/gocker",
+        "url": "https://github.com/boracomet/gocker",
+        "description": "Put your apps online from a web panel anyone can understand. One small Go binary for Linux, macOS, Windows and FreeBSD.",
+        "language": "Go",
+        "stars": 255,
+        "created_at": "2026-12-22T18:00:55Z"
+      },
+      {
+        "name": "Limbo0x01/osm",
+        "url": "https://github.com/Limbo0x01/osm",
+        "description": "AI bug bounty agent for your terminal (bugbounty, pentesting, CTF). Does recon, hunts for bugs and proves IDOR, XSS and SSRF with real evidence. Sandboxed, stays in scope, any model: Claude, GPT, Gemini or local. Claude Code can guide it over MCP.",
+        "language": "Go",
+        "stars": 149,
+        "created_at": "2026-12-21T11:06:27Z"
+      },
+      {
+        "name": "ombrine/ombrine",
+        "url": "https://github.com/ombrine/ombrine",
+        "description": "The Ombrine web browser",
+        "language": "Go",
+        "stars": 140,
+        "created_at": "2026-12-24T12:31:34Z"
+      },
+      {
+        "name": "acheong08/CVE-2026-114015",
+        "url": "https://github.com/acheong08/CVE-2026-114015",
+        "description": "IOS MITM exploit. Bypass certificate verification",
+        "language": "Go",
+        "stars": 119,
+        "created_at": "2026-12-22T07:56:43Z"
+      },
+      {
+        "name": "darklight4806/crimson-desert-visual-redux-reshade",
+        "url": "https://github.com/darklight4806/crimson-desert-visual-redux-reshade",
+        "description": "Crimson Desert Visual Redux ReShade is a custom post-processing preset crafted for Crimson Desert that refines color grading, sharpens textures, balances HDR lighting, and enhances atmospheric contrast. PC gamers and virtual photographers use it to achieve a cleaner, more cinematic visual look without heavy performance loss.",
+        "language": "Go",
+        "stars": 114,
+        "created_at": "2026-12-24T18:14:51Z"
+      },
+      {
+        "name": "majd/hermes",
+        "url": "https://github.com/majd/hermes",
+        "description": "A command-line tool that decrypts licensed ipa app packages. Educational research only.",
+        "language": "Go",
+        "stars": 106,
+        "created_at": "2026-12-24T16:52:46Z"
+      }
+    ]
+  }
+}
