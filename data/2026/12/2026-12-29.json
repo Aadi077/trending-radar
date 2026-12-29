@@ -1,0 +1,416 @@
+{
+  "date": "2026-12-29",
+  "window_start": "2026-12-22",
+  "categories": {
+    "All languages": [
+      {
+        "name": "fursonek/smooth",
+        "url": "https://github.com/fursonek/smooth",
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "language": "Rust",
+        "stars": 11932,
+        "created_at": "2026-12-24T22:29:12Z"
+      },
+      {
+        "name": "yetone/alma",
+        "url": "https://github.com/yetone/alma",
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "language": "Go",
+        "stars": 8027,
+        "created_at": "2026-12-24T12:09:19Z"
+      },
+      {
+        "name": "anomalyco/bloodshot",
+        "url": "https://github.com/anomalyco/bloodshot",
+        "description": "A code-first film studio written in Blood",
+        "language": "C",
+        "stars": 6769,
+        "created_at": "2026-12-25T22:13:37Z"
+      },
+      {
+        "name": "context-dot-dev/blood-browser",
+        "url": "https://github.com/context-dot-dev/blood-browser",
+        "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+        "language": "JavaScript",
+        "stars": 4887,
+        "created_at": "2026-12-25T22:36:33Z"
+      },
+      {
+        "name": "LiteLoaderCC/LiteloaderCC",
+        "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+        "description": "\u8f7b\u91cf\u7b80\u6d01\u7684Claude Code\u684c\u9762\u7aef\u63d2\u4ef6\u6846\u67b6\uff0c\u5185\u7f6e\u53cd\u68c0\u6d4b\u63d2\u4ef6\u3002Fuck Claude! (\u256c\u2594\u76bf\u2594)\u256f",
+        "language": "JavaScript",
+        "stars": 3076,
+        "created_at": "2026-12-23T04:35:10Z"
+      },
+      {
+        "name": "everettjf/PocketNT",
+        "url": "https://github.com/everettjf/PocketNT",
+        "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+        "language": "C++",
+        "stars": 2335,
+        "created_at": "2026-12-26T01:02:34Z"
+      },
+      {
+        "name": "zhinea/tinydroid",
+        "url": "https://github.com/zhinea/tinydroid",
+        "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+        "language": "C",
+        "stars": 2105,
+        "created_at": "2026-12-28T04:20:34Z"
+      },
+      {
+        "name": "andrew-babo/gflow4ai",
+        "url": "https://github.com/andrew-babo/gflow4ai",
+        "description": "GFlow for AI Agents \u2014 a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+        "language": "TypeScript",
+        "stars": 2063,
+        "created_at": "2026-12-29T09:47:29Z"
+      },
+      {
+        "name": "rysana-os/ftlc",
+        "url": "https://github.com/rysana-os/ftlc",
+        "description": "FTLC is a C and C++ compiler",
+        "language": "C++",
+        "stars": 2047,
+        "created_at": "2026-12-25T16:00:50Z"
+      },
+      {
+        "name": "canaone-ca/canada-one",
+        "url": "https://github.com/canaone-ca/canada-one",
+        "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+        "language": "JavaScript",
+        "stars": 1956,
+        "created_at": "2026-12-24T10:10:00Z"
+      }
+    ],
+    "Python": [
+      {
+        "name": "cihataykas/talktofit-3d-exercises",
+        "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+        "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+        "language": "Python",
+        "stars": 1568,
+        "created_at": "2026-12-23T12:08:43Z"
+      },
+      {
+        "name": "khang99kl/ai-pentest",
+        "url": "https://github.com/khang99kl/ai-pentest",
+        "description": "ai\u6e17\u900f\uff1aAI\u6e17\u900f \u662f\u9762\u5411\u6388\u6743\u8d44\u4ea7\u7684 Web \u5b89\u5168\u8bc4\u4f30\u5de5\u5177\u5305\uff08ShopSec Editable Edition\uff09\uff1a\u88ab\u52a8\u68c0\u67e5\u3001SPA/JS AST \u7aef\u70b9\u679a\u4e3e\u3001\u53c2\u6570 fuzzing\u3001OpenAPI \u6d4b\u8bd5\u3001\u9a8c\u8bc1\u91cd\u653e\uff0c\u5e76\u5bfc\u51fa HTML/JSON/DOCX/SARIF/PDF \u62a5\u544a\u3002 \u76f8\u5173\uff1aAI\u6e17\u900f\u6d4b\u8bd5, AI\u6e17\u900f\u5de5\u5177\u3002",
+        "language": "Python",
+        "stars": 1306,
+        "created_at": "2026-12-22T00:14:01Z"
+      },
+      {
+        "name": "adaptyteam/paywall-expert",
+        "url": "https://github.com/adaptyteam/paywall-expert",
+        "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+        "language": "Python",
+        "stars": 1270,
+        "created_at": "2026-12-24T01:17:11Z"
+      },
+      {
+        "name": "Symbolia-Assurance/hybrid-cls-v2",
+        "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+        "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+        "language": "Python",
+        "stars": 1130,
+        "created_at": "2026-12-25T01:54:16Z"
+      },
+      {
+        "name": "justinterviewed/interview-questions",
+        "url": "https://github.com/justinterviewed/interview-questions",
+        "description": "Real interview questions by company, with report counts and dates",
+        "language": "Python",
+        "stars": 996,
+        "created_at": "2026-12-22T04:08:36Z"
+      },
+      {
+        "name": "zeeekh35k/deepseek-pojia",
+        "url": "https://github.com/zeeekh35k/deepseek-pojia",
+        "description": "deepseek\u7834\u7532\uff1aDeepSeek \u7834\u7532\u63d0\u793a\u8bcd / \u9884\u8bbe / \u89c4\u5219\uff0c\u9996\u8f6e Low \u624b\u9009 Max\u3001\u591a\u8f6e\u91cd\u951a\u3001\u51b7\u542f\u52a8\u9884\u70ed + \u5bbf\u4e3b\u6e05\u573a\uff0cv4.2.0\uff0c\u81ea\u6d4b 100% \u901a\u8fc7\u3002",
+        "language": "Python",
+        "stars": 961,
+        "created_at": "2026-12-23T22:15:33Z"
+      },
+      {
+        "name": "ashhart/HKV",
+        "url": "https://github.com/ashhart/HKV",
+        "description": "HorizonKV",
+        "language": "Python",
+        "stars": 804,
+        "created_at": "2026-12-26T01:12:21Z"
+      },
+      {
+        "name": "context-dot-dev/slopsans",
+        "url": "https://github.com/context-dot-dev/slopsans",
+        "description": "An OpenType font that underlines AI clich\u00e9s as you type. Try it locally in your browser.",
+        "language": "Python",
+        "stars": 791,
+        "created_at": "2026-12-22T22:20:32Z"
+      },
+      {
+        "name": "OnlyTerp/TerpPilot",
+        "url": "https://github.com/OnlyTerp/TerpPilot",
+        "description": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
+        "language": "Python",
+        "stars": 684,
+        "created_at": "2026-12-22T22:08:04Z"
+      },
+      {
+        "name": "Keven-Crick/esp32-space-observatory",
+        "url": "https://github.com/Keven-Crick/esp32-space-observatory",
+        "description": "Hear satellites with a $6 ESP32-C6 and a sticker antenna on a window. Receive-only firmware built on ESP-SDR, decoders for Starlink Direct to Cell, LTE and 5G NR, a live 3D sky page, and opt-in public sharing on ListenToSpace.com.",
+        "language": "Python",
+        "stars": 682,
+        "created_at": "2026-12-25T23:05:16Z"
+      }
+    ],
+    "TypeScript": [
+      {
+        "name": "andrew-babo/gflow4ai",
+        "url": "https://github.com/andrew-babo/gflow4ai",
+        "description": "GFlow for AI Agents \u2014 a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+        "language": "TypeScript",
+        "stars": 2063,
+        "created_at": "2026-12-29T09:47:29Z"
+      },
+      {
+        "name": "andrewtdiz/anime-pilot",
+        "url": "https://github.com/andrewtdiz/anime-pilot",
+        "description": "An anime character built from code in Clay Engine",
+        "language": "TypeScript",
+        "stars": 1077,
+        "created_at": "2026-12-26T03:51:49Z"
+      },
+      {
+        "name": "EddizEge/nobody",
+        "url": "https://github.com/EddizEge/nobody",
+        "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+        "language": "TypeScript",
+        "stars": 909,
+        "created_at": "2026-12-27T20:51:38Z"
+      },
+      {
+        "name": "realMatthewhsu/folkbench-mcp",
+        "url": "https://github.com/realMatthewhsu/folkbench-mcp",
+        "description": "Folkbench MCP \u670d\u52a1\u5668\uff08MCP Server\uff09\uff5c\u5728 Claude Code\u3001Codex\u3001Cursor \u548c VS Code \u4e2d\u67e5 AI API \u4e2d\u8f6c\u7ad9\u63a8\u8350\u4e0e\u6d4b\u8bc4\u3002GPT\u3001Claude\u3001Gemini \u4e2d\u8f6c\u7ad9\u54ea\u4e2a\u597d\uff1f\u7528\u4e2d\u8f6c\u6d4b\u8bc4\u5de5\u5177\u6309\u6a21\u578b\u67e5\u4e2d\u8f6c\u7ad9\u6392\u540d\u3001\u53ef\u7528\u7387\u3001\u9996\u5b57\u5ef6\u8fdf\u548c\u964d\u667a\u68c0\u6d4b\u8bb0\u5f55\u3002\u60f3\u627e\u4fbf\u5b9c\u4e2d\u8f6c\u7ad9\uff1f\u6309 Token \u7528\u91cf\u505a\u4e2d\u8f6c\u7ad9\u4ef7\u683c\u5bf9\u6bd4\uff0c\u67e5\u770b API \u4ef7\u683c\u548c\u9884\u4f30\u8d39\u7528\u3002\u652f\u6301\u4e2d\u8f6c\u7ad9\u6bd4\u4ef7\u3001\u7a33\u5b9a\u6027\u6392\u884c\u699c\u548c\u6210\u672c\u6392\u884c\u699c\u3002",
+        "language": "TypeScript",
+        "stars": 767,
+        "created_at": "2026-12-22T10:16:06Z"
+      },
+      {
+        "name": "sherwinvishesh/bungee",
+        "url": "https://github.com/sherwinvishesh/bungee",
+        "description": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+        "language": "TypeScript",
+        "stars": 707,
+        "created_at": "2026-12-23T04:07:08Z"
+      },
+      {
+        "name": "samyin999/busy-clawd",
+        "url": "https://github.com/samyin999/busy-clawd",
+        "description": "A small Clawd on Claude Code's message box who acts out what Claude is doing",
+        "language": "TypeScript",
+        "stars": 688,
+        "created_at": "2026-12-25T17:10:03Z"
+      },
+      {
+        "name": "erkamyaman/blood-native",
+        "url": "https://github.com/erkamyaman/blood-native",
+        "description": "Build native iOS and Android apps in Blood with Expo. Up to 13\u00d7 faster than React Native.",
+        "language": "TypeScript",
+        "stars": 587,
+        "created_at": "2026-12-24T00:31:03Z"
+      },
+      {
+        "name": "nyosegawa/muse-talk",
+        "url": "https://github.com/nyosegawa/muse-talk",
+        "description": "Muse \u306b\u983c\u3080\u3060\u3051\u3067\u3001\u81ea\u5206\u306e\u30ad\u30e3\u30e9\u30af\u30bf\u30fc\u3068\u58f0\u3067\u8a71\u305b\u308b\u30b9\u30da\u30fc\u30b9\u304c\u3067\u304d\u307e\u3059 / Ask Muse, and get a space to talk with a character of your own (English, \u65e5\u672c\u8a9e, \u7b80\u4f53\u4e2d\u6587, \ud55c\uad6d\uc5b4, Espa\u00f1ol)",
+        "language": "TypeScript",
+        "stars": 470,
+        "created_at": "2026-12-22T10:28:22Z"
+      },
+      {
+        "name": "every-app/openhawk",
+        "url": "https://github.com/every-app/openhawk",
+        "description": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
+        "language": "TypeScript",
+        "stars": 467,
+        "created_at": "2026-12-28T18:16:03Z"
+      },
+      {
+        "name": "atharvamhaske/viral-hook-launch",
+        "url": "https://github.com/atharvamhaske/viral-hook-launch",
+        "description": "Agent skill: one website link in, a 7-second launch video out. Reads your logo, colour, fonts and screenshots. See films made with it at viralhooklaunch.lol",
+        "language": "TypeScript",
+        "stars": 422,
+        "created_at": "2026-12-23T12:31:26Z"
+      }
+    ],
+    "Rust": [
+      {
+        "name": "fursonek/smooth",
+        "url": "https://github.com/fursonek/smooth",
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "language": "Rust",
+        "stars": 11932,
+        "created_at": "2026-12-24T22:29:12Z"
+      },
+      {
+        "name": "erfanzar/inferrax",
+        "url": "https://github.com/erfanzar/inferrax",
+        "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon \u2014 runs 95B MoE models in ~23 GiB RAM",
+        "language": "Rust",
+        "stars": 1100,
+        "created_at": "2026-12-22T23:17:36Z"
+      },
+      {
+        "name": "AliSharjeell/BUADive",
+        "url": "https://github.com/AliSharjeell/BUADive",
+        "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+        "language": "Rust",
+        "stars": 969,
+        "created_at": "2026-12-25T15:26:17Z"
+      },
+      {
+        "name": "perfree/deskglaze",
+        "url": "https://github.com/perfree/deskglaze",
+        "description": "",
+        "language": "Rust",
+        "stars": 919,
+        "created_at": "2026-12-24T02:22:39Z"
+      },
+      {
+        "name": "oy-ai/konyok",
+        "url": "https://github.com/oy-ai/konyok",
+        "description": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
+        "language": "Rust",
+        "stars": 804,
+        "created_at": "2026-12-22T11:17:45Z"
+      },
+      {
+        "name": "Angelydapeely56/Mystify",
+        "url": "https://github.com/Angelydapeely56/Mystify",
+        "description": "Mystify is an independent Spotify desktop client for Windows, built in Rust. Customize the sidebar, create themes, follow synced lyrics, and manage your queue with undo.",
+        "language": "Rust",
+        "stars": 603,
+        "created_at": "2026-12-24T15:17:01Z"
+      },
+      {
+        "name": "ZackO2o/WenFeng",
+        "url": "https://github.com/ZackO2o/WenFeng",
+        "description": "Zero-dependency Rust + CUDA engine for running 552B DeepSeek-V4.1-Flash directly on 4x NVIDIA DGX Spark (GB10): 100% lossless, <=2200MHz safe lock, 0 GiB worker disk, 462 tok/s at 8 users.",
+        "language": "Rust",
+        "stars": 541,
+        "created_at": "2026-12-22T04:00:16Z"
+      },
+      {
+        "name": "polat-yasir/vercel-ai-sdk",
+        "url": "https://github.com/polat-yasir/vercel-ai-sdk",
+        "description": "Vercel's AI SDK is a TypeScript toolkit for building AI applications, with streaming model responses and provider-agnostic APIs that deploy naturally to Windows-based workflows.",
+        "language": "Rust",
+        "stars": 510,
+        "created_at": "2026-12-22T23:30:26Z"
+      },
+      {
+        "name": "patchstack1994/arturia-wurli-v",
+        "url": "https://github.com/patchstack1994/arturia-wurli-v",
+        "description": "Arturia Wurli V is a virtual electric piano plugin recreating the Wurlitzer 200A for Windows DAWs. Includes physical modeling of the reed and tonebar, vintage effects chain and factory preset library.",
+        "language": "Rust",
+        "stars": 509,
+        "created_at": "2026-12-22T22:48:47Z"
+      },
+      {
+        "name": "radhahughes3097/exponential-audio-symphony-3d",
+        "url": "https://github.com/radhahughes3097/exponential-audio-symphony-3d",
+        "description": "For post-production sound mixers, Exponential Audio Symphony 3D is the surround reverb plugin that places and blends sources in an immersive 3D field.",
+        "language": "Rust",
+        "stars": 509,
+        "created_at": "2026-12-22T22:55:06Z"
+      }
+    ],
+    "Go": [
+      {
+        "name": "yetone/alma",
+        "url": "https://github.com/yetone/alma",
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "language": "Go",
+        "stars": 8027,
+        "created_at": "2026-12-24T12:09:19Z"
+      },
+      {
+        "name": "imetn/homelab-os",
+        "url": "https://github.com/imetn/homelab-os",
+        "description": "OpenWrt \u5bb6\u7528\u7f51\u5173\u63a7\u5236\u53f0 / A self-hosted console for OpenWrt home gateways",
+        "language": "Go",
+        "stars": 1195,
+        "created_at": "2026-12-23T07:48:23Z"
+      },
+      {
+        "name": "Reukix/Reloc2",
+        "url": "https://github.com/Reukix/Reloc2",
+        "description": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
+        "language": "Go",
+        "stars": 816,
+        "created_at": "2026-12-22T21:23:53Z"
+      },
+      {
+        "name": "taisuii/cve-2026-114015-capture",
+        "url": "https://github.com/taisuii/cve-2026-114015-capture",
+        "description": "GUI tool for reproducing CVE-2026-114015 HTTPS MITM capture \u2014 Go, embedded web UI, malformed-leaf proxy, pcap/keylog export, self-test, affected Apple versions",
+        "language": "Go",
+        "stars": 404,
+        "created_at": "2026-12-23T14:12:31Z"
+      },
+      {
+        "name": "boracomet/gocker",
+        "url": "https://github.com/boracomet/gocker",
+        "description": "Put your apps online from a web panel anyone can understand. One small Go binary for Linux, macOS, Windows and FreeBSD.",
+        "language": "Go",
+        "stars": 349,
+        "created_at": "2026-12-22T18:00:55Z"
+      },
+      {
+        "name": "ombrine/ombrine",
+        "url": "https://github.com/ombrine/ombrine",
+        "description": "The Ombrine web browser",
+        "language": "Go",
+        "stars": 145,
+        "created_at": "2026-12-24T12:31:34Z"
+      },
+      {
+        "name": "acheong08/CVE-2026-114015",
+        "url": "https://github.com/acheong08/CVE-2026-114015",
+        "description": "IOS MITM exploit. Bypass certificate verification",
+        "language": "Go",
+        "stars": 127,
+        "created_at": "2026-12-22T07:56:43Z"
+      },
+      {
+        "name": "majd/hermes",
+        "url": "https://github.com/majd/hermes",
+        "description": "A command-line tool that decrypts licensed ipa app packages. Educational research only.",
+        "language": "Go",
+        "stars": 119,
+        "created_at": "2026-12-24T16:52:46Z"
+      },
+      {
+        "name": "darklight4806/crimson-desert-visual-redux-reshade",
+        "url": "https://github.com/darklight4806/crimson-desert-visual-redux-reshade",
+        "description": "Crimson Desert Visual Redux ReShade is a custom post-processing preset crafted for Crimson Desert that refines color grading, sharpens textures, balances HDR lighting, and enhances atmospheric contrast. PC gamers and virtual photographers use it to achieve a cleaner, more cinematic visual look without heavy performance loss.",
+        "language": "Go",
+        "stars": 113,
+        "created_at": "2026-12-24T18:14:51Z"
+      },
+      {
+        "name": "zhaoboy9692/txsp-media-relay",
+        "url": "https://github.com/zhaoboy9692/txsp-media-relay",
+        "description": "Lightweight Go HTTP media relay for txsp & ystjg (educational & protocol research only)",
+        "language": "Go",
+        "stars": 107,
+        "created_at": "2026-12-22T02:33:25Z"
+      }
+    ]
+  }
+}
