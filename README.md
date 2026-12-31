@@ -2,24 +2,24 @@
 
 An archive of the fastest-rising **new** GitHub repositories (created in the last 7 days, ranked by stars), collected automatically by GitHub Actions.
 
-**Last updated:** 2026-12-29 · **Days archived:** 79
+**Last updated:** 2026-12-31 · **Days archived:** 80
 
 ## Today's top new repos
 
 | # | Repo | ⭐ | Description |
 |---|---|---|---|
-| 1 | [fursonek/smooth](https://github.com/fursonek/smooth) | 11,932 | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
-| 2 | [yetone/alma](https://github.com/yetone/alma) | 8,027 | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android |
-| 3 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 6,769 | A code-first film studio written in Blood |
-| 4 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | 4,887 | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppet... |
-| 5 | [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) | 3,076 | 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ |
-| 6 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | 2,335 | Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 wit... |
-| 7 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | 2,105 | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtua... |
-| 8 | [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) | 2,063 | GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any... |
-| 9 | [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | 2,047 | FTLC is a C and C++ compiler |
-| 10 | [canaone-ca/canada-one](https://github.com/canaone-ca/canada-one) | 1,956 | Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather an... |
+| 1 | [fursonek/smooth](https://github.com/fursonek/smooth) | 14,184 | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
+| 2 | [yetone/alma](https://github.com/yetone/alma) | 8,468 | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android |
+| 3 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 8,411 | A code-first film studio written in Blood |
+| 4 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | 5,867 | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppet... |
+| 5 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | 4,322 | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtua... |
+| 6 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | 4,229 | Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 wit... |
+| 7 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | 3,708 | Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engin... |
+| 8 | [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | 3,229 | HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root |
+| 9 | [constantterm/gln](https://github.com/constantterm/gln) | 2,923 |  |
+| 10 | [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | 2,257 | FTLC is a C and C++ compiler |
 
-More languages: [`data/2026/12/2026-12-29.md`](data/2026/12/2026-12-29.md)
+More languages: [`data/2026/12/2026-12-31.md`](data/2026/12/2026-12-31.md)
 
 ## How it works
 
